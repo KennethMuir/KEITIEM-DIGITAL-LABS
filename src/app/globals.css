@@ -567,3 +567,2089 @@ button { font: inherit; }
     height: 112px;
   }
 }
+/* KEITIEM SAAS LIGHT REDESIGN V1 */
+
+/* KEITIEM SAAS LIGHT REDESIGN V1 */
+.inner-page:has(.saas-page) {
+  background: #F3F4F6;
+  color: #10172A;
+}
+
+.inner-page:has(.saas-page) .inner-hero {
+  padding-top: 100px;
+  padding-bottom: 85px;
+}
+
+.inner-page:has(.saas-page) .inner-hero .eyebrow {
+  color: #64718A;
+}
+
+.inner-page:has(.saas-page) .inner-hero h1 {
+  color: #10172A;
+}
+
+.inner-page:has(.saas-page) .inner-hero > p {
+  color: #65718A;
+}
+
+.inner-page:has(.saas-page) .inner-hero .gradient-text {
+  background: linear-gradient(105deg, #245BDB, #8067F5);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.saas-page {
+  color: #10172A;
+  --saas-muted: #65718A;
+  --saas-line: #E3E7EF;
+  --saas-blue: #245BDB;
+  --saas-violet: #8067F5;
+  --saas-mint: #19A989;
+}
+
+.saas-gradient {
+  background: linear-gradient(105deg, #245BDB 0%, #8067F5 75%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.saas-page .eyebrow {
+  color: #68758C;
+}
+
+.saas-page .inner-section {
+  padding-top: 78px;
+  padding-bottom: 88px;
+}
+
+.saas-page .inner-section-heading h2,
+.saas-page .split-content h2 {
+  color: #10172A;
+}
+
+.saas-section-intro {
+  max-width: 570px;
+  margin-top: 17px;
+  color: var(--saas-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.saas-offering-grid {
+  gap: 18px;
+}
+
+.saas-page .saas-offering-card {
+  min-height: 215px;
+  padding: 27px;
+  border: 1px solid #E5E8EF;
+  background: #FFFFFF;
+  box-shadow: 0 8px 28px rgba(16,23,42,.035);
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+
+.saas-page .saas-offering-card:hover {
+  transform: translateY(-4px);
+  border-color: #C9D6F5;
+  box-shadow: 0 14px 32px rgba(16,23,42,.075);
+}
+
+.saas-page .offering-number {
+  color: #98A3B6;
+}
+
+.saas-solution-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  margin: 13px 0 14px;
+  border-radius: 11px;
+  background: #EDF2FF;
+  color: #245BDB;
+}
+
+.saas-offering-card:nth-child(2) .saas-solution-icon {
+  background: #F1EDFF;
+  color: #8067F5;
+}
+
+.saas-offering-card:nth-child(3) .saas-solution-icon {
+  background: #E8F8F3;
+  color: #159B7D;
+}
+
+.saas-offering-card:nth-child(4) .saas-solution-icon {
+  background: #EEF1F7;
+  color: #52627D;
+}
+
+.saas-page .saas-offering-card h3 {
+  margin: 0 0 9px;
+  color: #17233B;
+  font-size: 17px;
+}
+
+.saas-page .saas-offering-card p {
+  margin: 0;
+  color: #68758C;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.saas-showcase {
+  padding: 92px 0 82px;
+  border-block: 1px solid #E5E8EF;
+  background: #EDEFF3;
+}
+
+.saas-showcase-heading {
+  display: grid;
+  grid-template-columns: 1.05fr .75fr;
+  align-items: end;
+  gap: 65px;
+  margin-bottom: 43px;
+}
+
+.saas-showcase-heading h2 {
+  margin: 20px 0 0;
+  color: #10172A;
+  font-size: clamp(34px, 4.7vw, 53px);
+  line-height: 1.15;
+  letter-spacing: -2.5px;
+}
+
+.saas-showcase-heading > p {
+  max-width: 430px;
+  margin: 0 0 5px;
+  color: #65718A;
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.saas-concept-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.saas-concept-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #E1E5ED;
+  border-radius: 13px;
+  background: #FFFFFF;
+  box-shadow: 0 10px 30px rgba(16,23,42,.045);
+}
+
+.saas-concept-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 17px 18px 13px;
+  color: #7B879C;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.saas-concept-label {
+  padding: 6px 8px;
+  border-radius: 20px;
+  background: #EEF2FF;
+  color: #4569C5;
+  font-size: 8px;
+  letter-spacing: .3px;
+  white-space: nowrap;
+}
+
+.saas-preview-stage {
+  display: flex;
+  align-items: center;
+  min-height: 260px;
+  padding: 12px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #F5F7FC, #EBEFF7);
+}
+
+.saas-window {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #E0E5EF;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #26334B;
+  box-shadow: 0 8px 24px rgba(30,48,82,.10);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mock-toolbar {
+  display: flex;
+  height: 36px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 10px;
+  border-bottom: 1px solid #EDF0F5;
+}
+
+.mock-brand,
+.mock-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mock-brand {
+  color: #1C2942;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.mock-brand-icon {
+  display: grid;
+  width: 21px;
+  height: 21px;
+  place-items: center;
+  border-radius: 6px;
+  background: #EAF0FF;
+  color: #3268D5;
+}
+
+.mock-brand-light {
+  color: #8290A8;
+  font-weight: 500;
+}
+
+.mock-toolbar-right {
+  color: #8793A7;
+}
+
+.mock-avatar {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: #E8EEFF;
+  color: #315BB0;
+  font-size: 7px;
+  font-weight: 800;
+}
+
+.mock-body {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  min-height: 220px;
+}
+
+.mock-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 15px 7px;
+  border-right: 1px solid #EDF0F5;
+  color: #8793A7;
+  font-size: 7px;
+}
+
+.mock-sidebar span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.mock-sidebar .mock-side-active {
+  color: #245BDB;
+  font-weight: 700;
+}
+
+.mock-content {
+  min-width: 0;
+  padding: 14px 11px;
+}
+
+.mock-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 13px;
+}
+
+.mock-heading strong {
+  display: block;
+  color: #26334B;
+  font-size: 10px;
+}
+
+.mock-heading small {
+  display: block;
+  margin-top: 4px;
+  color: #929DB0;
+  font-size: 7px;
+}
+
+.mock-date {
+  padding: 5px 7px;
+  border: 1px solid #E8EBF1;
+  border-radius: 4px;
+  color: #65718A;
+  font-size: 7px;
+  white-space: nowrap;
+}
+
+.mock-stats,
+.analytics-stats,
+.inventory-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.mock-stats > div,
+.analytics-stats > div,
+.inventory-stats > div {
+  min-width: 0;
+  padding: 9px 8px;
+  border: 1px solid #EDF0F5;
+  border-radius: 5px;
+  background: #FCFDFF;
+}
+
+.mock-stats small,
+.analytics-stats small,
+.inventory-stats small {
+  display: block;
+  color: #8793A7;
+  font-size: 7px;
+}
+
+.mock-stats strong,
+.analytics-stats strong,
+.inventory-stats strong {
+  display: inline-block;
+  margin-top: 5px;
+  color: #26334B;
+  font-size: 14px;
+}
+
+.mock-stats em,
+.analytics-stats em {
+  display: block;
+  margin-top: 3px;
+  color: #159B7D;
+  font-size: 7px;
+  font-style: normal;
+}
+
+.mock-panel {
+  padding: 9px;
+  border: 1px solid #EDF0F5;
+  border-radius: 5px;
+}
+
+.mock-panel-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.mock-panel-title strong {
+  color: #3B4860;
+  font-size: 8px;
+}
+
+.mock-panel-title small {
+  color: #4774D0;
+  font-size: 7px;
+}
+
+.mock-person {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 0;
+  border-top: 1px solid #F0F2F6;
+}
+
+.mock-person-avatar {
+  display: grid;
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 7px;
+  font-weight: 700;
+}
+
+.avatar-blue { background: #E8EEFF; color: #3567CB; }
+.avatar-violet { background: #F0EBFF; color: #8067F5; }
+.avatar-mint { background: #E6F8F1; color: #159B7D; }
+
+.mock-person > span:nth-child(2) {
+  min-width: 0;
+  flex: 1;
+}
+
+.mock-person b,
+.mock-person small {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mock-person b {
+  color: #3C4960;
+  font-size: 7px;
+}
+
+.mock-person small {
+  margin-top: 3px;
+  color: #929DB0;
+  font-size: 6px;
+}
+
+.mock-person i {
+  color: #6680B4;
+  font-size: 6px;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.analytics-icon { background: #F0ECFF; color: #8067F5; }
+.analytics-avatar { background: #EDE9FF; color: #7056D2; }
+
+.analytics-content {
+  padding: 15px 12px;
+}
+
+.analytics-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.analytics-stats > div {
+  padding: 8px 6px;
+}
+
+.analytics-stats strong {
+  font-size: 11px;
+}
+
+.chart-panel {
+  padding: 10px;
+}
+
+.chart-area {
+  display: grid;
+  grid-template-columns: 23px minmax(0, 1fr);
+  height: 105px;
+  gap: 5px;
+}
+
+.chart-y-labels {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2px 0;
+  color: #A1AABC;
+  font-size: 6px;
+}
+
+.chart-plot {
+  position: relative;
+  min-width: 0;
+}
+
+.chart-grid-lines {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chart-grid-lines i {
+  display: block;
+  height: 1px;
+  background: #EDF0F5;
+}
+
+.chart-plot svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.chart-months {
+  display: flex;
+  justify-content: space-between;
+  margin: 7px 0 0 27px;
+  color: #9AA5B6;
+  font-size: 6px;
+}
+
+.inventory-icon { background: #E6F8F1; color: #159B7D; }
+.inventory-avatar { background: #E6F8F1; color: #159B7D; }
+
+.inventory-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.inventory-stats > div {
+  padding: 8px 6px;
+}
+
+.inventory-stats strong {
+  font-size: 12px;
+}
+
+.inventory-stats .stock-warning {
+  color: #D58B31;
+}
+
+.mock-add-button {
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: #245BDB;
+  color: #FFFFFF;
+  font-size: 7px;
+  white-space: nowrap;
+}
+
+.inventory-table {
+  padding: 9px 7px;
+}
+
+.inventory-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 30px 43px;
+  align-items: center;
+  gap: 4px;
+  min-height: 27px;
+  border-top: 1px solid #F0F2F6;
+  color: #56637A;
+  font-size: 7px;
+}
+
+.inventory-row > span:first-child {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.inventory-row > b {
+  color: #46536A;
+  font-size: 7px;
+}
+
+.inventory-row em {
+  font-size: 6px;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.inventory-header {
+  min-height: 22px;
+  color: #9AA5B6;
+  font-size: 6px;
+  letter-spacing: .4px;
+}
+
+.product-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  border-radius: 3px;
+}
+
+.swatch-blue { background: #B8CCFF; }
+.swatch-violet { background: #D3C5FF; }
+.swatch-mint { background: #B7EBD9; }
+.swatch-orange { background: #F4D7B2; }
+
+.stock-good { color: #159B7D; }
+.stock-low { color: #D58B31; }
+
+.saas-concept-info {
+  padding: 20px 20px 22px;
+}
+
+.saas-concept-category {
+  color: #71809A;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.saas-concept-info h3 {
+  margin: 9px 0 8px;
+  color: #17233B;
+  font-size: 21px;
+  letter-spacing: -.6px;
+}
+
+.saas-concept-info p {
+  min-height: 62px;
+  margin: 0;
+  color: #68758C;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.saas-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.saas-tags span {
+  padding: 6px 9px;
+  border: 1px solid #E5E9F1;
+  border-radius: 20px;
+  background: #F8F9FC;
+  color: #64718A;
+  font-size: 8px;
+}
+
+.saas-disclaimer {
+  margin: 20px 0 0;
+  color: #8792A5;
+  font-size: 10px;
+  text-align: center;
+}
+
+.saas-purpose-band {
+  border-block: 1px solid #E4E8EF;
+  background: #FFFFFF;
+}
+
+.saas-purpose-band .large-copy {
+  color: #65718A;
+}
+
+.saas-benefit-list {
+  display: grid;
+  gap: 13px;
+  margin: 23px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #46536A;
+  font-size: 12px;
+}
+
+.saas-benefit-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saas-benefit-list svg {
+  flex-shrink: 0;
+  color: #159B7D;
+}
+
+.saas-page .saas-final-section {
+  padding-top: 75px;
+  padding-bottom: 85px;
+}
+
+.saas-final-section h2 {
+  color: #10172A;
+}
+
+.saas-final-section > p {
+  color: #68758C;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.saas-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  color: #245BDB;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.saas-text-link:hover {
+  color: #8067F5;
+}
+
+.inner-page:has(.saas-page) .inner-cta {
+  border-color: #DCE3F1;
+  background: linear-gradient(115deg, #E5EDFF, #EEEAFE);
+}
+
+.inner-page:has(.saas-page) .inner-cta .eyebrow {
+  color: #52617C;
+}
+
+.inner-page:has(.saas-page) .inner-cta h2 {
+  color: #10172A;
+}
+
+.inner-page:has(.saas-page) .inner-cta .gradient-text {
+  background: linear-gradient(105deg, #245BDB, #8067F5);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.inner-page:has(.saas-page) .inner-cta p {
+  color: #65718A;
+}
+
+@media (max-width: 1000px) {
+  .saas-concept-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .saas-concept-card:last-child {
+    grid-column: 1 / -1;
+    width: min(100%, 520px);
+    justify-self: center;
+  }
+}
+
+@media (max-width: 760px) {
+  .inner-page:has(.saas-page) .inner-hero {
+    padding-top: 75px;
+    padding-bottom: 55px;
+  }
+
+  .saas-page .inner-section {
+    padding-top: 65px;
+    padding-bottom: 70px;
+  }
+
+  .saas-showcase {
+    padding: 68px 0 60px;
+  }
+
+  .saas-showcase-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  .saas-concept-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saas-concept-card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .saas-preview-stage {
+    min-height: 245px;
+    padding: 15px;
+  }
+
+  .saas-window {
+    max-width: 440px;
+    margin-inline: auto;
+  }
+
+  .saas-purpose-band .split-content {
+    gap: 20px;
+  }
+
+  .saas-page .saas-final-section {
+    padding-top: 60px;
+    padding-bottom: 65px;
+  }
+}
+
+@media (max-width: 390px) {
+  .saas-preview-stage {
+    padding: 8px;
+  }
+
+  .mock-body {
+    grid-template-columns: 65px minmax(0, 1fr);
+  }
+
+  .mock-sidebar {
+    padding-inline: 5px;
+    font-size: 6px;
+  }
+
+  .mock-content {
+    padding-inline: 7px;
+  }
+
+  .saas-concept-info {
+    padding-inline: 16px;
+  }
+}
+/* KEITIEM SAAS HERO LAPTOP V1 */
+.inner-page:has(.saas-page) .inner-hero {
+  padding-top: 92px;
+  padding-bottom: 88px;
+}
+
+.inner-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 34px;
+}
+
+.inner-hero-copy {
+  min-width: 0;
+}
+
+.inner-hero-copy h1 {
+  max-width: 650px;
+}
+
+.inner-hero-copy > p {
+  max-width: 570px;
+}
+
+.inner-hero-visual {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1100px;
+}
+
+.saas-hero-laptop {
+  width: 100%;
+  max-width: 570px;
+  margin: 8px auto 0;
+  filter: drop-shadow(0 24px 22px rgba(16, 23, 42, .15));
+  transform: rotateY(-7deg) rotateX(2deg);
+}
+
+.saas-laptop-screen {
+  position: relative;
+  overflow: hidden;
+  padding: 13px 10px 10px;
+  border: 2px solid #34415A;
+  border-bottom: 5px solid #10172A;
+  border-radius: 15px 15px 7px 7px;
+  background: linear-gradient(145deg, #25334C, #10172A);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.18);
+}
+
+.saas-laptop-camera {
+  position: absolute;
+  z-index: 2;
+  top: 5px;
+  left: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #8290A8;
+  transform: translateX(-50%);
+}
+
+.saas-laptop-display {
+  overflow: hidden;
+  aspect-ratio: 1.58 / 1;
+  border-radius: 4px;
+  background: #F7F8FC;
+}
+
+.saas-laptop-display .saas-window {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 10px;
+}
+
+.saas-laptop-display .mock-toolbar {
+  min-height: 34px;
+  padding: 0 12px;
+}
+
+.saas-laptop-display .mock-body {
+  min-height: 0;
+}
+
+.saas-laptop-display .mock-sidebar {
+  width: 105px;
+  padding: 12px 8px;
+}
+
+.saas-laptop-display .mock-content {
+  min-width: 0;
+  padding: 13px;
+}
+
+.saas-laptop-display .mock-heading strong {
+  font-size: 12px;
+}
+
+.saas-laptop-display .mock-heading small,
+.saas-laptop-display .mock-stats small,
+.saas-laptop-display .mock-person small {
+  font-size: 8px;
+}
+
+.saas-laptop-display .mock-stats {
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.saas-laptop-display .mock-stats > div {
+  padding: 9px;
+}
+
+.saas-laptop-display .mock-stats strong {
+  font-size: 15px;
+}
+
+.saas-laptop-display .mock-panel {
+  padding: 10px;
+}
+
+.saas-laptop-display .mock-person {
+  padding: 7px 0;
+}
+
+.saas-laptop-base {
+  position: relative;
+  width: 112%;
+  height: 13px;
+  margin-left: -6%;
+  border-radius: 2px 2px 13px 13px;
+  background: linear-gradient(180deg, #C5CCD7 0%, #8793A5 48%, #59677C 100%);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.85);
+  clip-path: polygon(5% 0, 95% 0, 100% 75%, 97% 100%, 3% 100%, 0 75%);
+}
+
+.saas-laptop-base span {
+  display: block;
+  width: 18%;
+  height: 4px;
+  margin: 0 auto;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(180deg, #7D899A, #AAB3C0);
+}
+
+@media (max-width: 1000px) {
+  .inner-hero-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+    gap: 22px;
+  }
+
+  .saas-laptop-display .mock-sidebar {
+    width: 78px;
+  }
+
+  .saas-laptop-display .mock-sidebar span {
+    font-size: 7px;
+  }
+}
+
+@media (max-width: 760px) {
+  .inner-page:has(.saas-page) .inner-hero {
+    padding-top: 75px;
+    padding-bottom: 55px;
+  }
+
+  .inner-hero-layout {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .inner-hero-copy h1 {
+    max-width: 620px;
+  }
+
+  .inner-hero-visual {
+    width: 100%;
+  }
+
+  .saas-hero-laptop {
+    width: min(100%, 530px);
+    transform: none;
+  }
+}
+
+@media (max-width: 430px) {
+  .saas-laptop-screen {
+    padding: 11px 6px 6px;
+    border-radius: 10px 10px 5px 5px;
+  }
+
+  .saas-laptop-display .mock-sidebar {
+    display: none;
+  }
+
+  .saas-laptop-display .mock-content {
+    padding: 9px;
+  }
+
+  .saas-laptop-display .mock-stats strong {
+    font-size: 12px;
+  }
+
+  .saas-laptop-base {
+    height: 10px;
+  }
+}
+
+/* KEITIEM SAAS SOLUTIONS VISUALS V1 */
+.saas-page .saas-offering-card {
+  overflow: hidden;
+}
+
+.saas-card-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 158px;
+  margin: 0 0 22px;
+  overflow: hidden;
+  border: 1px solid rgba(220, 227, 240, .85);
+  border-radius: 13px;
+  background: linear-gradient(135deg, #F3F6FF 0%, #F8F9FD 58%, #EEF1FF 100%);
+}
+
+.saas-card-visual::before,
+.saas-card-visual::after {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.saas-card-visual::before {
+  width: 170px;
+  height: 170px;
+  right: -75px;
+  top: -95px;
+  background: rgba(36, 91, 219, .07);
+}
+
+.saas-card-visual::after {
+  width: 120px;
+  height: 120px;
+  left: -65px;
+  bottom: -85px;
+  background: rgba(128, 103, 245, .07);
+}
+
+.solution-dashboard {
+  position: relative;
+  z-index: 1;
+  width: 86%;
+  height: 122px;
+  overflow: hidden;
+  border: 1px solid #E1E7F3;
+  border-radius: 8px;
+  background: #FFFFFF;
+  box-shadow: 0 9px 24px rgba(30, 50, 90, .11);
+  transform: perspective(700px) rotateY(-5deg) rotateX(2deg);
+}
+
+.solution-dashboard-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 27px;
+  padding: 0 9px;
+  border-bottom: 1px solid #EDF0F6;
+}
+
+.solution-mini-logo {
+  display: grid;
+  width: 17px;
+  height: 17px;
+  place-items: center;
+  border-radius: 5px;
+  background: #245BDB;
+  color: #FFFFFF;
+}
+
+.solution-mini-search {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  height: 15px;
+  padding-inline: 6px;
+  border-radius: 4px;
+  background: #F4F6FA;
+  color: #98A3B6;
+  font-size: 6px;
+}
+
+.solution-mini-avatar {
+  display: grid;
+  width: 17px;
+  height: 17px;
+  place-items: center;
+  border-radius: 50%;
+  background: #E8F8F3;
+  color: #159B7D;
+}
+
+.solution-dashboard-body {
+  display: grid;
+  grid-template-columns: 25px 1fr;
+  height: 95px;
+}
+
+.solution-dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-right: 1px solid #EDF0F6;
+}
+
+.solution-dashboard-sidebar i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  background: #DCE5F8;
+}
+
+.solution-dashboard-sidebar i:first-child {
+  background: #245BDB;
+}
+
+.solution-dashboard-content {
+  padding: 8px 10px;
+}
+
+.solution-dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 7px;
+}
+
+.solution-dashboard-heading span:first-child {
+  width: 42px;
+  height: 5px;
+  border-radius: 4px;
+  background: #263753;
+}
+
+.solution-dashboard-heading span:last-child {
+  width: 24px;
+  height: 5px;
+  border-radius: 4px;
+  background: #E8EDF5;
+}
+
+.solution-dashboard-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.solution-dashboard-stats div {
+  display: grid;
+  gap: 3px;
+  padding: 5px 7px;
+  border: 1px solid #EDF0F6;
+  border-radius: 5px;
+}
+
+.solution-dashboard-stats small {
+  color: #8995AA;
+  font-size: 5px;
+}
+
+.solution-dashboard-stats strong {
+  color: #24334F;
+  font-size: 10px;
+}
+
+.solution-dashboard-stats b {
+  width: 42%;
+  height: 3px;
+  border-radius: 4px;
+  background: #19C6A0;
+}
+
+.solution-dashboard-chart {
+  display: flex;
+  align-items: end;
+  gap: 7px;
+  height: 25px;
+  padding: 5px 8px 0;
+}
+
+.solution-dashboard-chart span {
+  flex: 1;
+  height: 45%;
+  border-radius: 3px 3px 0 0;
+  background: #B8CCF8;
+}
+
+.solution-dashboard-chart span:nth-child(2),
+.solution-dashboard-chart span:nth-child(5) {
+  height: 75%;
+}
+
+.solution-dashboard-chart span:nth-child(3),
+.solution-dashboard-chart span:nth-child(6) {
+  height: 58%;
+}
+
+.solution-dashboard-chart span:nth-child(4),
+.solution-dashboard-chart span:nth-child(7) {
+  height: 100%;
+  background: #245BDB;
+}
+
+/* E-commerce storefront */
+.saas-card-visual-2 {
+  background: linear-gradient(135deg, #F7F3FF, #F8F9FD 58%, #F0ECFF);
+}
+
+.solution-storefront {
+  position: relative;
+  z-index: 1;
+  width: 88%;
+  height: 119px;
+  padding: 10px 11px;
+  border: 1px solid #E9E3F7;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 9px 24px rgba(65, 45, 110, .10);
+}
+
+.solution-store-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #F0EDF6;
+  color: #9290A2;
+  font-size: 6px;
+}
+
+.solution-store-top svg {
+  color: #8067F5;
+}
+
+.solution-store-brand {
+  color: #27243D;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.solution-store-content {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 10px;
+  height: 82px;
+  padding-top: 9px;
+}
+
+.solution-store-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.solution-store-copy small {
+  color: #8067F5;
+  font-size: 5px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.solution-store-copy strong {
+  color: #28243E;
+  font-size: 12px;
+  line-height: 1.15;
+}
+
+.solution-store-copy > span {
+  margin-top: auto;
+  color: #8067F5;
+  font-size: 5px;
+  font-weight: 800;
+}
+
+.solution-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: end;
+  gap: 5px;
+}
+
+.solution-product {
+  position: relative;
+  height: 56px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #E9DDF8, #C9B5E8);
+}
+
+.solution-product-two {
+  height: 68px;
+  background: linear-gradient(145deg, #E9E6DD, #C9C1AF);
+}
+
+.solution-product-three {
+  height: 49px;
+  background: linear-gradient(145deg, #DDEDE8, #A8CEC1);
+}
+
+.solution-product span {
+  position: absolute;
+  width: 45%;
+  height: 58%;
+  left: 28%;
+  bottom: 8px;
+  border-radius: 7px 7px 4px 4px;
+  background: rgba(255, 255, 255, .72);
+  box-shadow: 0 3px 8px rgba(50, 40, 70, .10);
+}
+
+.solution-product-two span {
+  width: 57%;
+  height: 43%;
+  left: 21%;
+  border-radius: 50% 50% 5px 5px;
+}
+
+.solution-product-three span {
+  width: 52%;
+  height: 65%;
+  left: 24%;
+  border-radius: 4px;
+}
+
+/* Business workflow and automation */
+.saas-card-visual-3 {
+  background: linear-gradient(135deg, #ECFAF6, #F7FBFA 60%, #E9F7F3);
+}
+
+.solution-workflow {
+  position: relative;
+  z-index: 1;
+  width: 89%;
+  padding: 12px 10px 9px;
+  border: 1px solid #DDEFE9;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 9px 24px rgba(20, 100, 80, .08);
+}
+
+.solution-workflow-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #40566A;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .35px;
+}
+
+.solution-workflow-label svg {
+  color: #159B7D;
+}
+
+.solution-workflow-label > span {
+  margin-left: auto;
+  color: #159B7D;
+  font-size: 6px;
+}
+
+.solution-flow-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+  margin: 13px 0 11px;
+}
+
+.solution-flow-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 62px;
+  height: 49px;
+  border: 1px solid #E2E9F2;
+  border-radius: 7px;
+  background: #F8FAFD;
+  color: #52627D;
+}
+
+.solution-flow-node small {
+  color: #64738A;
+  font-size: 6px;
+}
+
+.solution-flow-node-accent {
+  border-color: #DCD5FA;
+  background: #F5F2FF;
+  color: #8067F5;
+}
+
+.solution-flow-node-success {
+  border-color: #CDEDE2;
+  background: #EFFAF5;
+  color: #159B7D;
+}
+
+.solution-flow-connector {
+  color: #9BA9BB;
+  font-size: 13px;
+}
+
+.solution-workflow-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  padding-top: 8px;
+  border-top: 1px solid #EDF2F1;
+}
+
+.solution-workflow-footer span {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #7A8999;
+  font-size: 5px;
+}
+
+.solution-workflow-footer span span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #19C6A0;
+}
+
+/* Scalable cloud infrastructure */
+.saas-card-visual-4 {
+  background: linear-gradient(135deg, #F0F3F9, #F8F9FC 60%, #EDF1F8);
+}
+
+.solution-infrastructure {
+  position: relative;
+  z-index: 1;
+  width: 89%;
+  padding: 11px 10px 8px;
+  border: 1px solid #E1E6EF;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 9px 24px rgba(35, 50, 80, .09);
+}
+
+.solution-infra-top,
+.solution-infra-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #78869B;
+  font-size: 6px;
+  font-weight: 800;
+  letter-spacing: .35px;
+}
+
+.solution-infra-top > span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #159B7D;
+  font-size: 5px;
+}
+
+.solution-infra-top i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #19C6A0;
+}
+
+.solution-infra-network {
+  display: grid;
+  grid-template-columns: 1fr 24px 1fr;
+  align-items: center;
+  gap: 5px;
+  min-height: 76px;
+  padding: 7px 5px;
+}
+
+.solution-infra-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 4px;
+  border: 1px solid #D8E3FA;
+  border-radius: 7px;
+  background: #F2F6FF;
+  color: #245BDB;
+}
+
+.solution-infra-node small,
+.solution-infra-services small {
+  color: #63718A;
+  font-size: 6px;
+}
+
+.solution-infra-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.solution-infra-links i {
+  width: 100%;
+  height: 1px;
+  background: #B8C7DF;
+}
+
+.solution-infra-services {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.solution-infra-services div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 5px;
+  border: 1px solid #E9EDF4;
+  border-radius: 5px;
+  background: #FAFBFD;
+  color: #52627D;
+}
+
+.solution-infra-services div:first-child {
+  color: #159B7D;
+}
+
+.solution-infra-services div:nth-child(2) {
+  color: #8067F5;
+}
+
+.solution-infra-footer {
+  padding-top: 7px;
+  border-top: 1px solid #EDF0F5;
+  color: #8793A6;
+  font-size: 5px;
+}
+
+.solution-infra-footer > span:last-child {
+  color: #159B7D;
+  font-size: 8px;
+}
+
+.solution-infra-footer small {
+  color: #8793A6;
+  font-size: 5px;
+  font-weight: 500;
+}
+
+@media (max-width: 760px) {
+  .saas-page .saas-card-visual {
+    height: 150px;
+    margin-bottom: 19px;
+  }
+}
+
+@media (max-width: 390px) {
+  .saas-page .saas-card-visual {
+    height: 140px;
+  }
+
+  .solution-workflow-footer span {
+    font-size: 4.5px;
+  }
+}
+
+/* KEITIEM WEB DESIGN GRAPHITE REDESIGN V1 */
+.inner-page:has(.web-design-page) {
+  background: #25282E;
+  color: #F5F7FB;
+}
+
+.inner-page:has(.web-design-page) .inner-hero {
+  padding-top: 88px;
+  padding-bottom: 92px;
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(36,91,219,.16), transparent 48%),
+    linear-gradient(135deg, #292D34 0%, #22252B 100%);
+}
+
+.inner-page:has(.web-design-page) .inner-hero .eyebrow,
+.inner-page:has(.web-design-page) .web-design-page .eyebrow {
+  color: #AEB8C8;
+}
+
+.inner-page:has(.web-design-page) .inner-hero h1 {
+  color: #F7F8FA;
+}
+
+.inner-page:has(.web-design-page) .inner-hero > p,
+.inner-page:has(.web-design-page) .inner-hero-copy > p {
+  color: #B1BAC8;
+}
+
+.inner-page:has(.web-design-page) .inner-hero .gradient-text,
+.inner-page:has(.web-design-page) .web-design-page .gradient-text {
+  background: linear-gradient(105deg, #70A2FF 0%, #A18BFF 52%, #5AD8B7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.web-design-hero-visual {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(100px, .75fr);
+  gap: 13px;
+  padding: 15px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 18px;
+  background: rgba(255,255,255,.055);
+  box-shadow: 0 24px 70px rgba(0,0,0,.24);
+}
+
+.web-design-hero-main {
+  position: relative;
+  min-height: 300px;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #353B46;
+}
+
+.web-design-hero-main img,
+.web-design-hero-tile img,
+.web-design-card-image img {
+  object-fit: cover;
+}
+
+.web-design-image-label {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  padding: 8px 11px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 5px;
+  background: rgba(19,23,30,.78);
+  color: #F7F8FA;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+  backdrop-filter: blur(8px);
+}
+
+.web-design-hero-secondary {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 13px;
+  min-height: 300px;
+}
+
+.web-design-hero-tile {
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #353B46;
+}
+
+.web-design-hero-caption {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 3px 4px 0;
+  color: #C1CAD7;
+  font-size: 11px;
+  letter-spacing: .3px;
+}
+
+.web-design-caption-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #19C6A0;
+  box-shadow: 0 0 12px rgba(25,198,160,.65);
+}
+
+.web-design-page .inner-section {
+  background: #25282E;
+}
+
+.web-design-page .inner-section-heading {
+  margin-bottom: 38px;
+}
+
+.web-design-page .inner-section-heading h2 {
+  color: #F5F7FB;
+}
+
+.web-design-page .offering-grid {
+  gap: 18px;
+}
+
+.web-design-page .web-design-card {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  padding: 14px 14px 25px;
+  border: 1px solid #414650;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #30343C, #292D34);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.web-design-page .web-design-card:hover {
+  transform: translateY(-5px);
+  border-color: #647CA7;
+  box-shadow: 0 18px 38px rgba(0,0,0,.2);
+}
+
+.web-design-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8.5;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 8px;
+  background: #3B414B;
+}
+
+.web-design-card-image img {
+  transition: transform .45s ease;
+}
+
+.web-design-card:hover .web-design-card-image img {
+  transform: scale(1.035);
+}
+
+.web-design-page .web-design-card .offering-number {
+  top: auto;
+  right: 25px;
+  margin-top: 20px;
+  color: #A7B4C8;
+}
+
+.web-design-page .web-design-card > svg {
+  margin: 20px 0 12px;
+  color: #8BAEFF;
+}
+
+.web-design-page .web-design-card h3 {
+  margin: 20px 0 9px;
+  color: #F5F7FB;
+  font-size: 18px;
+}
+
+.web-design-page .web-design-card p {
+  margin: 0;
+  color: #B1BAC8;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.inner-page:has(.web-design-page) .inner-band {
+  border-block-color: #414650;
+  background:
+    radial-gradient(ellipse at 75% 50%, rgba(36,91,219,.16), transparent 60%),
+    #202329;
+}
+
+.inner-page:has(.web-design-page) .split-content h2 {
+  color: #F5F7FB;
+}
+
+.inner-page:has(.web-design-page) .check-list {
+  color: #D0D7E2;
+}
+
+.inner-page:has(.web-design-page) .inner-cta {
+  border-color: #414650;
+  background: linear-gradient(115deg, #303945, #302D3D);
+}
+
+.inner-page:has(.web-design-page) .inner-cta h2 {
+  color: #F5F7FB;
+}
+
+.inner-page:has(.web-design-page) .inner-cta p {
+  color: #B1BAC8;
+}
+
+@media (max-width: 760px) {
+  .inner-page:has(.web-design-page) .inner-hero {
+    padding-top: 65px;
+    padding-bottom: 55px;
+  }
+
+  .web-design-hero-visual {
+    grid-template-columns: minmax(0, 1fr) 90px;
+    gap: 8px;
+    padding: 9px;
+    border-radius: 12px;
+  }
+
+  .web-design-hero-main {
+    min-height: 205px;
+  }
+
+  .web-design-hero-secondary {
+    min-height: 205px;
+    gap: 8px;
+  }
+
+  .web-design-hero-caption {
+    font-size: 10px;
+  }
+
+  .web-design-page .web-design-card {
+    padding: 11px 11px 22px;
+  }
+
+  .web-design-card-image {
+    aspect-ratio: 16 / 9;
+  }
+}
+/* KEITIEM GRAPHITE THEME FOR NON-SAAS PAGES V1 */
+
+/* Home page */
+body:has(main > .hero) {
+  background: #25282E;
+  color: #F5F7FB;
+}
+
+body:has(main > .hero) .hero {
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(36,91,219,.16), transparent 48%),
+    linear-gradient(135deg, #292D34 0%, #22252B 100%);
+}
+
+body:has(main > .hero) .trust-strip {
+  background: #22252B;
+  border-color: #414650;
+}
+
+body:has(main > .hero) .services-section,
+body:has(main > .hero) .approach-section {
+  background: #25282E;
+}
+
+body:has(main > .hero) .statement-section {
+  background:
+    radial-gradient(ellipse at 70% 50%, rgba(36,91,219,.14), transparent 55%),
+    #202329;
+  border-color: #414650;
+}
+
+body:has(main > .hero) .service-card {
+  background: linear-gradient(145deg, #303640, #292D34 70%);
+  border-color: #414650;
+}
+
+body:has(main > .hero) .service-violet {
+  background: linear-gradient(145deg, #34313F, #292D34 70%);
+}
+
+body:has(main > .hero) .principle-grid,
+body:has(main > .hero) .principle-card + .principle-card {
+  border-color: #414650;
+}
+
+body:has(main > .hero) .cta-panel {
+  background: linear-gradient(115deg, #303945, #302D3D);
+  border-color: #414650;
+}
+
+/* About, Contact and Work pages — SaaS and Web Design excluded */
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) {
+  background: #25282E;
+  color: #F5F7FB;
+}
+
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .inner-hero {
+  background:
+    radial-gradient(ellipse at 78% 45%, rgba(36,91,219,.16), transparent 48%),
+    linear-gradient(135deg, #292D34 0%, #22252B 100%);
+}
+
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .inner-section {
+  background: #25282E;
+}
+
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .inner-band {
+  background:
+    radial-gradient(ellipse at 75% 50%, rgba(36,91,219,.16), transparent 60%),
+    #202329;
+  border-color: #414650;
+}
+
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .offering-card,
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .work-card,
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .featured-project,
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .portfolio-note,
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .contact-form {
+  background: linear-gradient(145deg, #30353D, #292D34);
+  border-color: #414650;
+}
+
+.inner-page:not(:has(.saas-page)):not(:has(.web-design-page)) .inner-cta {
+  background: linear-gradient(115deg, #303945, #302D3D);
+  border-color: #414650;
+}
+
+/* KEITIEM HOMEPAGE TWO-DIVISION REDESIGN V1 */
+.home-divisions-page {
+  min-height: 78vh;
+  background: #25282E;
+  color: #F5F7FB;
+}
+
+.home-divisions {
+  padding-top: clamp(76px, 10vw, 132px);
+  padding-bottom: clamp(80px, 10vw, 132px);
+}
+
+.home-divisions-heading {
+  max-width: 760px;
+  margin-bottom: 54px;
+}
+
+.home-divisions-heading h1 {
+  margin: 18px 0 22px;
+  color: #F5F7FB;
+  font-size: clamp(2.7rem, 6vw, 5.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.055em;
+}
+
+.home-divisions-intro {
+  max-width: 650px;
+  color: #B8C0CC;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.home-division-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.home-division-card {
+  display: flex;
+  min-height: 390px;
+  flex-direction: column;
+  padding: clamp(26px, 4vw, 42px);
+  border: 1px solid #414650;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #303640, #252A32 75%);
+  color: #F5F7FB;
+  text-decoration: none;
+  transition: border-color 180ms ease, transform 180ms ease,
+    background 180ms ease;
+}
+
+.home-division-card:hover {
+  transform: translateY(-5px);
+  border-color: #70A2FF;
+  background: linear-gradient(145deg, #353D49, #292E38 75%);
+}
+
+.home-division-card:focus-visible {
+  outline: 2px solid #70A2FF;
+  outline-offset: 4px;
+}
+
+.home-division-number {
+  color: #8FAEFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.home-division-card h2 {
+  margin: 25px 0 14px;
+  color: #F5F7FB;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  letter-spacing: -0.04em;
+}
+
+.home-division-card p {
+  color: #B8C0CC;
+  line-height: 1.75;
+}
+
+.home-division-card ul {
+  display: grid;
+  gap: 12px;
+  margin: 25px 0 32px;
+  padding-left: 19px;
+  color: #E0E5ED;
+  line-height: 1.5;
+}
+
+.home-division-card li::marker {
+  color: #19C6A0;
+}
+
+.home-division-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #414650;
+  color: #8FAEFF;
+  font-weight: 700;
+}
+
+.home-division-link span {
+  font-size: 1.35rem;
+  transition: transform 180ms ease;
+}
+
+.home-division-card:hover .home-division-link span {
+  transform: translate(3px, -3px);
+}
+
+@media (max-width: 760px) {
+  .home-division-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-division-card {
+    min-height: 0;
+  }
+}

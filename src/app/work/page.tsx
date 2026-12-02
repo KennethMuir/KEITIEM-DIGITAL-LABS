@@ -42,6 +42,14 @@ const portfolioProjects = [
     image: "/images/nairobi-westlands-spa-preview.webp",
     href: "https://nairobi-westlandsspa.vercel.app/",
   },
+  {
+    number: "06",
+    title: "Velloria Westland Spa",
+    text: "A featured website project for a spa and hospitality brand.",
+    tag: "SPA & HOSPITALITY",
+    image: "/images/velloria-westland-spa-preview.webp",
+    href: "https://velloriawestlandspa.com/",
+  },
 ];
 
 export default function WorkPage() {
@@ -55,8 +63,8 @@ export default function WorkPage() {
         <div className="featured-project">
           <div className="featured-project-visual">
             <Image
-              src="/images/velloria-westland-spa-preview.webp"
-              alt="Velloria Westland Spa official homepage"
+              src="/images/clicknshop-portfolio-preview.png"
+              alt="ClickNShop e-commerce project preview"
               fill
               priority
               sizes="(max-width: 700px) 100vw, 50vw"
@@ -65,20 +73,12 @@ export default function WorkPage() {
           </div>
 
           <div className="featured-project-content">
-            <span className="eyebrow">WEB DESIGN</span>
-            <h2>Velloria Westland Spa</h2>
+            <span className="eyebrow">E-COMMERCE</span>
+            <h2>ClickNShop</h2>
             <p>
-              A featured website project for a spa and wellness brand.
-              Explore the live website.
+              A featured e-commerce project showcased through its storefront
+              design and shopping experience.
             </p>
-            <a
-              href="https://velloriawestlandspa.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-link"
-            >
-              Visit Live Website <ArrowUpRight size={17} />
-            </a>
           </div>
         </div>
 
@@ -99,15 +99,17 @@ export default function WorkPage() {
               <div className="work-meta">{tag}</div>
               <h2>{title}</h2>
               <p>{text}</p>
-              <a
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-link"
-                style={{ margin: "8px 23px 0" }}
-              >
-                Visit Live Website <ArrowUpRight size={17} />
-              </a>
+              {href && (
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-link"
+                  style={{ margin: "8px 23px 0" }}
+                >
+                  Visit Live Website <ArrowUpRight size={17} />
+                </a>
+              )}
             </article>
           ))}
         </div>

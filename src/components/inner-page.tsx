@@ -9,6 +9,7 @@ type InnerPageProps = {
   title: ReactNode;
   description: string;
   children: ReactNode;
+  heroVisual?: ReactNode;
 };
 
 export default function InnerPage({
@@ -16,17 +17,33 @@ export default function InnerPage({
   title,
   description,
   children,
+  heroVisual,
 }: InnerPageProps) {
   return (
     <>
       <SiteHeader />
       <main className="inner-page">
         <section className="inner-hero section-shell">
-          <div className="eyebrow">
-            <span className="status-dot" /> {eyebrow}
-          </div>
-          <h1>{title}</h1>
-          <p>{description}</p>
+          {heroVisual ? (
+            <div className="inner-hero-layout">
+              <div className="inner-hero-copy">
+                <div className="eyebrow">
+                  <span className="status-dot" /> {eyebrow}
+                </div>
+                <h1>{title}</h1>
+                <p>{description}</p>
+              </div>
+              <div className="inner-hero-visual">{heroVisual}</div>
+            </div>
+          ) : (
+            <>
+              <div className="eyebrow">
+                <span className="status-dot" /> {eyebrow}
+              </div>
+              <h1>{title}</h1>
+              <p>{description}</p>
+            </>
+          )}
         </section>
         {children}
         <section className="inner-cta section-shell">
@@ -73,4 +90,3 @@ export default function InnerPage({
     </>
   );
 }
-
