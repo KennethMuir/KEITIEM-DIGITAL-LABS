@@ -10,6 +10,8 @@ type InnerPageProps = {
   description: string;
   children: ReactNode;
   heroVisual?: ReactNode;
+  hideHero?: boolean;
+  hideCta?: boolean;
 };
 
 export default function InnerPage({
@@ -18,11 +20,14 @@ export default function InnerPage({
   description,
   children,
   heroVisual,
+  hideHero = false,
+  hideCta = false,
 }: InnerPageProps) {
   return (
     <>
       <SiteHeader />
       <main className="inner-page">
+        {!hideHero && (
         <section className="inner-hero section-shell">
           {heroVisual ? (
             <div className="inner-hero-layout">
@@ -45,7 +50,9 @@ export default function InnerPage({
             </>
           )}
         </section>
+        )}
         {children}
+        {!hideCta && (
         <section className="inner-cta section-shell">
           <div>
             <span className="eyebrow">HAVE SOMETHING IN MIND?</span>
@@ -56,6 +63,7 @@ export default function InnerPage({
             Start a project <ArrowUpRight size={17} />
           </Link>
         </section>
+        )}
       </main>
       <footer className="site-footer">
         <div className="section-shell">
@@ -74,7 +82,6 @@ export default function InnerPage({
               <Link href="/web-design">Web Design</Link>
               <Link href="/saas-ecommerce">SaaS / E-Commerce</Link>
               <Link href="/work">Our Work</Link>
-              <Link href="/about">About</Link>
               <Link href="/contact">Contact</Link>
             </div>
             <Link href="/contact" className="footer-contact">

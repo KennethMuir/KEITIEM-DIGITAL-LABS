@@ -10,7 +10,7 @@ const links = [
   { label: "Web Design", href: "/web-design" },
   { label: "SaaS / E-Commerce", href: "/saas-ecommerce" },
   { label: "Our Work", href: "/work" },
-  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function SiteHeader() {
