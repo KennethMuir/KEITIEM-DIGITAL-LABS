@@ -2653,3 +2653,540 @@ body:has(main > .hero) .cta-panel {
     min-height: 0;
   }
 }
+
+/* KEITIEM CONTACT-ABOUT COMBINED V1 */
+.contact-combined {
+  padding-top: 76px;
+  padding-bottom: 85px;
+  max-width: 940px;
+}
+
+.contact-form-heading {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.contact-form-heading h1 {
+  margin: 18px 0 12px;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -2.5px;
+}
+
+.contact-form-heading > p {
+  color: #B1BAC8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-combined .contact-form {
+  width: 100%;
+}
+
+.contact-about {
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.contact-about .split-content {
+  gap: 45px;
+}
+
+@media (max-width: 760px) {
+  .contact-combined {
+    padding-top: 48px;
+    padding-bottom: 60px;
+  }
+
+  .contact-form-heading h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .contact-about {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}
+
+/* KEITIEM HOMEPAGE VISUAL POLISH V2 */
+
+.home-divisions-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(36, 91, 219, .19), transparent 38%),
+    radial-gradient(ellipse at 88% 72%, rgba(128, 103, 245, .14), transparent 38%),
+    linear-gradient(135deg, #171C27 0%, #25282E 48%, #1D222C 100%);
+}
+
+.home-divisions-page::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  opacity: .2;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+.home-divisions {
+  position: relative;
+}
+
+.home-divisions-heading h1 {
+  text-shadow: 0 8px 35px rgba(0,0,0,.22);
+}
+
+.home-divisions-intro {
+  color: #C1C9D7;
+}
+
+.home-division-grid {
+  gap: 25px;
+}
+
+.home-division-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 410px;
+  border: 1px solid rgba(151, 174, 220, .2);
+  border-radius: 17px;
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(65, 119, 224, .2), transparent 48%),
+    linear-gradient(145deg, #343E50 0%, #292F3B 52%, #222833 100%);
+  box-shadow:
+    0 22px 55px rgba(0,0,0,.24),
+    inset 0 1px 0 rgba(255,255,255,.07);
+  transition:
+    transform .35s cubic-bezier(.2,.75,.25,1),
+    border-color .35s ease,
+    box-shadow .35s ease,
+    background .35s ease;
+}
+
+.home-division-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -100px;
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+  background: rgba(65, 119, 224, .16);
+  filter: blur(65px);
+  opacity: .75;
+  transition: opacity .35s ease, transform .5s ease;
+  pointer-events: none;
+}
+
+.home-division-card:nth-child(2) {
+  border-color: rgba(174, 151, 226, .22);
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(128, 103, 245, .23), transparent 48%),
+    linear-gradient(145deg, #3B374B 0%, #302D3B 52%, #252833 100%);
+}
+
+.home-division-card:nth-child(2)::before {
+  background: rgba(151, 112, 245, .2);
+}
+
+.home-division-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(112, 162, 255, .72);
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(65, 119, 224, .28), transparent 52%),
+    linear-gradient(145deg, #39465B 0%, #2B3443 55%, #242B37 100%);
+  box-shadow:
+    0 30px 70px rgba(0,0,0,.36),
+    0 0 35px rgba(36,91,219,.1),
+    inset 0 1px 0 rgba(255,255,255,.1);
+}
+
+.home-division-card:nth-child(2):hover {
+  border-color: rgba(174, 151, 255, .72);
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(128, 103, 245, .3), transparent 52%),
+    linear-gradient(145deg, #443D59 0%, #332F43 55%, #272936 100%);
+  box-shadow:
+    0 30px 70px rgba(0,0,0,.36),
+    0 0 35px rgba(128,103,245,.12),
+    inset 0 1px 0 rgba(255,255,255,.1);
+}
+
+.home-division-card:hover::before {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.home-division-number {
+  color: #9BB9FF;
+  letter-spacing: 1.8px;
+}
+
+.home-division-card:nth-child(2) .home-division-number {
+  color: #C0ACFF;
+}
+
+.home-division-card h2 {
+  letter-spacing: -.045em;
+  text-shadow: 0 4px 18px rgba(0,0,0,.2);
+}
+
+.home-division-card p {
+  color: #C2CAD7;
+}
+
+.home-division-card ul {
+  color: #E4E9F2;
+}
+
+.home-division-card li::marker {
+  color: #43D6B1;
+}
+
+.home-division-link {
+  border-top-color: rgba(255,255,255,.15);
+  color: #A9C2FF;
+}
+
+.home-division-card:nth-child(2) .home-division-link {
+  color: #C3B1FF;
+}
+
+.home-division-link span {
+  transition: transform .25s ease;
+}
+
+@media (max-width: 760px) {
+  .home-divisions {
+    padding-top: 76px;
+    padding-bottom: 82px;
+  }
+
+  .home-division-card {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-division-card,
+  .home-division-card::before,
+  .home-division-link span {
+    transition: none !important;
+  }
+}
+/* KEITIEM HOMEPAGE CARD VISUALS V3 */
+
+.home-division-card {
+  padding-top: 190px;
+}
+
+.home-division-card::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 25px;
+  left: 32px;
+  right: 32px;
+  height: 140px;
+  overflow: hidden;
+  border: 1px solid rgba(151, 174, 220, .27);
+  border-radius: 11px;
+  background:
+    linear-gradient(90deg, #78A5FF 0 7px, #35445B 7px 100%)
+      0 0 / 100% 21px no-repeat,
+    linear-gradient(135deg, #245BDB, #8067F5)
+      13px 43px / 43% 75px no-repeat,
+    linear-gradient(#D9E5FF)
+      62% 45px / 26% 8px no-repeat,
+    linear-gradient(#697990)
+      62% 62px / 30% 6px no-repeat,
+    linear-gradient(#46566D)
+      62% 78px / 23% 6px no-repeat,
+    linear-gradient(#35465D)
+      62% 96px / 30% 20px no-repeat,
+    linear-gradient(145deg, #26364C, #182337);
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,.08);
+  transform: perspective(700px) rotateX(2deg);
+  transition: transform .4s ease, box-shadow .4s ease;
+  pointer-events: none;
+}
+
+.home-division-card:nth-child(2)::after {
+  background:
+    linear-gradient(90deg, #B7A2FF 0 7px, #41405A 7px 100%)
+      0 0 / 100% 21px no-repeat,
+    linear-gradient(#443F60)
+      0 21px / 19% 119px no-repeat,
+    linear-gradient(135deg, #8067F5, #4F75DB)
+      30% 40px / 18% 35px no-repeat,
+    linear-gradient(135deg, #19C6A0, #277D91)
+      54% 40px / 18% 35px no-repeat,
+    linear-gradient(135deg, #E0B66D, #A66B9A)
+      78% 40px / 15% 35px no-repeat,
+    linear-gradient(90deg, #9D8AFF 0 35%, #3B4560 35% 100%)
+      30% 91px / 62% 6px no-repeat,
+    linear-gradient(90deg, #19C6A0 0 58%, #39445A 58% 100%)
+      30% 106px / 62% 6px no-repeat,
+    linear-gradient(145deg, #29283F, #1B2432);
+  border-color: rgba(174,151,226,.3);
+}
+
+.home-division-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.home-division-card:hover::after {
+  transform: perspective(700px) rotateX(0) translateY(-3px);
+  box-shadow:
+    0 20px 42px rgba(0,0,0,.35),
+    0 0 25px rgba(112,162,255,.12);
+}
+
+.home-division-card:nth-child(2):hover::after {
+  box-shadow:
+    0 20px 42px rgba(0,0,0,.35),
+    0 0 25px rgba(161,139,255,.14);
+}
+
+@media (max-width: 760px) {
+  .home-division-card {
+    padding-top: 180px;
+  }
+
+  .home-division-card::after {
+    left: 26px;
+    right: 26px;
+    height: 125px;
+  }
+}
+
+/* KEITIEM FULL-PAGE TECH BACKGROUND V4 */
+
+.home-divisions-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 8% 12%, rgba(36, 91, 219, .25), transparent 35%),
+    radial-gradient(ellipse at 92% 28%, rgba(128, 103, 245, .19), transparent 34%),
+    radial-gradient(ellipse at 50% 95%, rgba(25, 198, 160, .08), transparent 42%),
+    linear-gradient(135deg, #080F1D 0%, #111B2D 48%, #101426 100%);
+}
+
+/* Subtle digital grid */
+.home-divisions-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .24;
+  background-image:
+    linear-gradient(rgba(111, 157, 232, .09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(111, 157, 232, .09) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: linear-gradient(to bottom, black, transparent 95%);
+}
+
+/* Abstract circuit paths and network nodes */
+.home-divisions-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .38;
+  background-image:
+    radial-gradient(circle, rgba(105, 164, 255, .8) 1.2px, transparent 2.5px),
+    radial-gradient(circle, rgba(157, 132, 255, .65) 1px, transparent 2.5px),
+    linear-gradient(90deg, transparent 49.7%, rgba(73, 128, 215, .2) 50%, transparent 50.3%),
+    linear-gradient(0deg, transparent 49.7%, rgba(73, 128, 215, .16) 50%, transparent 50.3%),
+    repeating-linear-gradient(135deg, transparent 0 88px, rgba(91, 139, 220, .075) 89px, transparent 90px 150px);
+  background-size:
+    180px 180px,
+    240px 240px,
+    180px 180px,
+    180px 180px,
+    100% 100%;
+  background-position:
+    12px 24px,
+    90px 110px,
+    0 0,
+    0 0,
+    center;
+  mask-image: linear-gradient(to bottom, black 0%, rgba(0,0,0,.7) 55%, transparent 100%);
+}
+
+/* Keep all existing homepage content above the background effects */
+.home-divisions-heading,
+.home-division-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.home-division-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (max-width: 760px) {
+  .home-divisions-page::before {
+    background-size: 40px 40px;
+    opacity: .18;
+  }
+
+  .home-divisions-page::after {
+    opacity: .22;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-divisions-page::before,
+  .home-divisions-page::after {
+    animation: none;
+  }
+}
+
+/* KEITIEM PHOTOGRAPHIC TECH BACKGROUND V5 */
+
+.home-divisions-page {
+  background-image:
+    radial-gradient(
+      ellipse at 8% 12%,
+      rgba(36, 91, 219, .32),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 92% 28%,
+      rgba(128, 103, 245, .25),
+      transparent 38%
+    ),
+    linear-gradient(
+      110deg,
+      rgba(5, 12, 25, .94) 0%,
+      rgba(8, 16, 31, .82) 48%,
+      rgba(9, 13, 29, .91) 100%
+    ),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2400&q=85");
+
+  background-size:
+    auto,
+    auto,
+    auto,
+    cover;
+
+  background-position:
+    center,
+    center,
+    center,
+    center;
+
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+@media (max-width: 760px) {
+  .home-divisions-page {
+    background-position: center, center, center, 58% center;
+  }
+}
+
+/* KEITIEM UPLOADED ILLUSTRATION BACKGROUND V6 */
+
+.home-divisions-page {
+  background-color: #080F1D;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(5, 12, 25, .18) 0%,
+      rgba(5, 12, 25, .48) 48%,
+      rgba(5, 12, 25, .94) 100%
+    ),
+    url("/images/keitiem-playful-tech-background.jpg");
+  background-size: 100% 100%, min(100%, 900px) auto;
+  background-position: center, center 8%;
+  background-repeat: no-repeat;
+}
+
+.home-divisions-page::before { opacity: .10; }
+.home-divisions-page::after { opacity: .12; }
+
+.home-divisions-heading,
+.home-division-grid {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 760px) {
+  .home-divisions-page {
+    background-size: 100% 100%, 100% auto;
+    background-position: center, center top;
+  }
+}
+
+/* KEITIEM FULL-SCREEN ILLUSTRATION V7 */
+
+.home-divisions-page {
+  min-height: 100vh;
+  background-size: 100% 100%, cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}
+
+/* KEITIEM SUBTLE ILLUSTRATION V8 */
+
+.home-divisions-page {
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(5, 12, 25, .82) 0%,
+      rgba(5, 12, 25, .86) 48%,
+      rgba(5, 12, 25, .96) 100%
+    ),
+    url("/images/keitiem-playful-tech-background.jpg") !important;
+
+  background-size: 100% 100%, cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* KEITIEM FAINT ILLUSTRATION V9 */
+
+.home-divisions-page {
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(5, 12, 25, .95) 0%,
+      rgba(5, 12, 25, .96) 48%,
+      rgba(5, 12, 25, .98) 100%
+    ),
+    url("/images/keitiem-playful-tech-background.jpg") !important;
+}
+
+/* KEITIEM REMOVE CARD IMAGES V10 */
+.home-division-card {
+  padding-top: 38px !important;
+}
+
+.home-division-card::after {
+  content: none !important;
+  display: none !important;
+}
+
+@media (max-width: 760px) {
+  .home-division-card {
+    padding-top: 30px !important;
+  }
+}
