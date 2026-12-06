@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 const availableServices = [
@@ -15,19 +16,14 @@ const availableServices = [
   "Something else",
 ];
 
-type ContactFormProps = {
-  initialService: string;
-  initialMessage: string;
-};
-
-export default function ContactForm({
-  initialService,
-  initialMessage,
-}: ContactFormProps) {
+export default function ContactForm() {
+  const searchParams = useSearchParams();
+  const requestedService = searchParams.get("service") || "";
+  const requestedMessage = searchParams.get("message") || "";
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [feedback, setFeedback] = useState("");
-  const [service, setService] = useState(availableServices.includes(initialService) ? initialService : "");
-  const [message, setMessage] = useState(initialMessage.slice(0, 5000));
+  const [service, setService] = useState(availableServices.includes(requestedService) ? requestedService : "");
+  const [message, setMessage] = useState(requestedMessage.slice(0, 5000));
 
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
