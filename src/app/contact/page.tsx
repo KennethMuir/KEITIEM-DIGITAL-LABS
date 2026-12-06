@@ -1,7 +1,12 @@
 import InnerPage from "@/components/inner-page";
 import ContactForm from "./contact-form";
+import { Suspense } from "react";
 
-export default function ContactPage() {
+export default function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ service?: string; message?: string }>;
+}) {
   return (
     <InnerPage
       eyebrow="CONTACT KEITIEM DIGITAL LABS"
@@ -17,7 +22,9 @@ export default function ContactPage() {
           <p>Share your project details and we&apos;ll get back to you.</p>
         </div>
 
-        <ContactForm />
+        <Suspense fallback={<p>Loading contact form...</p>}>
+          <ContactFormWithParams searchParams={searchParams} />
+        </Suspense>
 
         <a
           className="contact-whatsapp"
@@ -48,5 +55,22 @@ export default function ContactPage() {
         </div>
       </section>
     </InnerPage>
+  );
+}
+
+async function ContactFormWithParams({
+  searchParams,
+}: {
+  searchParams: Promise<{ service?: string; message?: string }>;
+}) {
+  const params = await searchParams;
+  const initialService = typeof params.service === "string" ? params.service : "";
+  const initialMessage = typeof params.message === "string" ? params.message : "";
+
+  return (
+    <ContactForm
+      initialService={initialService}
+      initialMessage={initialMessage}
+    />
   );
 }

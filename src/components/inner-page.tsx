@@ -81,6 +81,7 @@ export default function InnerPage({
             <div className="footer-links">
               <Link href="/web-design">Web Design</Link>
               <Link href="/saas-ecommerce">SaaS / E-Commerce</Link>
+              <Link href="/services">Services</Link>
               <Link href="/work">Our Work</Link>
               <Link href="/contact">Contact</Link>
             </div>

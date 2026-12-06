@@ -9,6 +9,7 @@ const links = [
   { label: "Home", href: "/" },
   { label: "Web Design", href: "/web-design" },
   { label: "SaaS / E-Commerce", href: "/saas-ecommerce" },
+  { label: "Services", href: "/services" },
   { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
 ];

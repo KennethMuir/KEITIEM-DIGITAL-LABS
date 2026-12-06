@@ -3190,3 +3190,343 @@ body:has(main > .hero) .cta-panel {
     padding-top: 30px !important;
   }
 }
+
+/* KEITIEM SERVICES EXPANSION */
+.home-additional-services {
+  position: relative;
+  z-index: 1;
+  margin-top: 100px;
+}
+
+.home-additional-heading {
+  max-width: 650px;
+  margin-bottom: 32px;
+}
+
+.home-additional-heading h2 {
+  margin: 15px 0;
+  color: #F5F7FB;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.home-additional-heading > p:last-child {
+  max-width: 570px;
+  color: #B8C2D1;
+  line-height: 1.8;
+}
+
+.home-additional-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.home-service-card {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  padding: 25px;
+  border: 1px solid rgba(151,174,220,.18);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(39,52,73,.88), rgba(25,33,48,.92));
+  color: #F5F7FB;
+  text-decoration: none;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.home-service-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(112,162,255,.65);
+  background: linear-gradient(145deg, rgba(48,66,94,.95), rgba(29,39,57,.98));
+}
+
+.home-service-card:focus-visible,
+.home-services-all:focus-visible {
+  outline: 2px solid #70A2FF;
+  outline-offset: 4px;
+}
+
+.home-service-number {
+  color: #8FAEFF;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.home-service-card h3 {
+  margin: 22px 0 10px;
+  color: #F5F7FB;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+.home-service-card p {
+  margin: 0 0 22px;
+  color: #B8C2D1;
+  font-size: .9rem;
+  line-height: 1.7;
+}
+
+.home-service-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,.13);
+  color: #A9C2FF;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.home-services-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  color: #A9C2FF;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.home-services-all span {
+  transition: transform .2s ease;
+}
+
+.home-services-all:hover span {
+  transform: translate(3px, -3px);
+}
+
+/* Services detail page */
+.services-page {
+  color: #F5F7FB;
+}
+
+.services-page .inner-section {
+  padding-top: 25px;
+  padding-bottom: 90px;
+}
+
+.services-intro {
+  max-width: 690px;
+  margin-bottom: 38px;
+}
+
+.services-intro h2 {
+  margin: 0 0 15px;
+  color: #F5F7FB;
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  letter-spacing: -.04em;
+}
+
+.services-intro p {
+  color: #B8C2D1;
+  line-height: 1.85;
+}
+
+.services-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.service-detail-card {
+  padding: clamp(23px, 3vw, 32px);
+  border: 1px solid #414650;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #30353D, #292D34);
+}
+
+.service-detail-number {
+  color: #8FAEFF;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.service-detail-card h3 {
+  margin: 16px 0 22px;
+  color: #F5F7FB;
+  font-size: 1.35rem;
+  letter-spacing: -.025em;
+}
+
+.service-detail-card h4 {
+  margin: 18px 0 7px;
+  color: #AFC5FF;
+  font-size: .88rem;
+}
+
+.service-detail-card p {
+  margin: 0;
+  color: #C1C9D7;
+  font-size: .92rem;
+  line-height: 1.8;
+}
+
+.service-detail-card .service-benefit {
+  margin-top: 17px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,.13);
+}
+
+.services-note {
+  margin-top: 28px;
+  color: #929EAF;
+  font-size: .82rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .home-additional-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .home-additional-services {
+    margin-top: 72px;
+  }
+
+  .home-additional-grid,
+  .services-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-service-card {
+    min-height: 190px;
+  }
+
+  .services-page .inner-section {
+    padding-top: 10px;
+    padding-bottom: 65px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-service-card,
+  .home-services-all span {
+    transition: none !important;
+  }
+}
+/* Service card photography */
+.service-image {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 116px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 10px;
+  background-color: #202936;
+  background-position: center;
+  background-size: cover;
+}
+
+.service-image::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    110deg,
+    rgba(13, 22, 37, .12),
+    rgba(13, 22, 37, .42)
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.service-image--website-care {
+  background-image: url("/images/services/website-care.jpg");
+}
+
+.service-image--digital-marketing {
+  background-image: url("/images/services/digital-marketing.jpg");
+}
+
+.service-image--crm-lead-management {
+  background-image: url("/images/services/crm-lead-management.jpg");
+}
+
+.service-image--content-brand-management {
+  background-image: url("/images/services/content-brand-management.jpg");
+}
+
+.service-image--business-automation {
+  background-image: url("/images/services/business-automation.jpg");
+}
+
+.service-image--digital-strategy {
+  background-image: url("/images/services/digital-strategy.jpg");
+}
+
+.home-service-image {
+  height: 108px;
+  margin-bottom: 18px;
+  transition: filter .25s ease, transform .35s ease;
+}
+
+.home-service-card:hover .home-service-image {
+  filter: brightness(1.08);
+  transform: scale(1.015);
+}
+
+.home-service-card h3 {
+  margin-top: 4px;
+}
+
+.service-detail-image {
+  height: 150px;
+  margin-bottom: 22px;
+}
+
+@media (max-width: 640px) {
+  .home-service-image {
+    height: 100px;
+  }
+
+  .service-detail-image {
+    height: 125px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-service-image {
+    transition: none;
+  }
+}
+/* Contact form disclaimer */
+.contact-message-disclaimer {
+  margin: -12px 0 22px;
+  color: #929EAF;
+  font-size: .82rem;
+  line-height: 1.65;
+}
+
+/* Service-specific contact buttons */
+.service-contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  align-self: flex-start;
+  margin-top: 24px;
+  text-decoration: none;
+}
+
+.service-contact-button span {
+  transition: transform .2s ease;
+}
+
+.service-contact-button:hover span {
+  transform: translate(3px, -3px);
+}
+
+@media (max-width: 640px) {
+  .service-contact-button {
+    width: 100%;
+  }
+}

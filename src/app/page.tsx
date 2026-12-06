@@ -68,6 +68,71 @@ export default function HomePage() {
               </span>
             </Link>
           </div>
+
+          <div className="home-additional-services">
+            <div className="home-additional-heading">
+              <p className="eyebrow">02 / ADDITIONAL SERVICES</p>
+              <h2>More ways to move your business forward.</h2>
+              <p>
+                Practical digital support for the everyday challenges
+                that come with running and growing a business.
+              </p>
+            </div>
+
+            <div className="home-additional-grid">
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--website-care" aria-hidden="true" />
+                <span className="home-service-number">01</span>
+                <h3>Website Care &amp; Maintenance</h3>
+                <p>Keep your website secure, updated, reliable and performing at its best.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--digital-marketing" aria-hidden="true" />
+                <span className="home-service-number">02</span>
+                <h3>Digital Marketing &amp; Media Buying</h3>
+                <p>Reach the right audiences through focused digital campaigns and measurable activity.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--crm-lead-management" aria-hidden="true" />
+                <span className="home-service-number">03</span>
+                <h3>CRM &amp; Lead Management</h3>
+                <p>Organise enquiries, manage customer relationships and make follow-ups easier.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--content-brand-management" aria-hidden="true" />
+                <span className="home-service-number">04</span>
+                <h3>Content &amp; Brand Management</h3>
+                <p>Present a consistent, professional brand across your digital channels.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--business-automation" aria-hidden="true" />
+                <span className="home-service-number">05</span>
+                <h3>Business Automation &amp; Integrations</h3>
+                <p>Connect the tools you use and reduce repetitive administrative work.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+
+              <Link href="/services" className="home-service-card">
+                <div className="home-service-image service-image service-image--digital-strategy" aria-hidden="true" />
+                <span className="home-service-number">06</span>
+                <h3>Digital Strategy &amp; Advisory</h3>
+                <p>Make informed technology decisions based on your goals and operations.</p>
+                <span className="home-service-link">Explore service <span aria-hidden="true">↗</span></span>
+              </Link>
+            </div>
+
+            <Link href="/services" className="home-services-all">
+              View all services <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
         </section>
       </main>
     </>
