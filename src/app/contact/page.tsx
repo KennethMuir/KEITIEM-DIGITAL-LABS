@@ -22,6 +22,19 @@ export default function ContactPage() {
           <ContactForm />
         </Suspense>
 
+        <p className="contact-response-note">
+          <strong>Haven&apos;t received a response within 24 hours?</strong>{" "}
+          Contact us directly on{" "}
+          <a
+            href="https://wa.me/254702734775?text=Hello%20KEITIEM%20DIGITAL%20LABS%2C%20I%20am%20following%20up%20on%20my%20enquiry."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp
+          </a>
+          {" "}and we&apos;ll be happy to assist.
+        </p>
+
         <a
           className="contact-whatsapp"
           href="https://wa.me/254702734775?text=Hello%20KEITIEM%20DIGITAL%20LABS%2C%20I%20would%20like%20to%20make%20an%20enquiry."
