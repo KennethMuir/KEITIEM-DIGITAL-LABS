@@ -129,6 +129,86 @@ export default function HomePage() {
               </Link>
             </div>
 
+          <div className="ministry-initiative">
+            <div className="ministry-initiative-copy">
+              <p className="ministry-initiative-eyebrow">A SPECIAL INITIATIVE / FAITH &amp; COMMUNITY</p>
+              <h2>Websites for Christian Non-Profits.</h2>
+              <p className="ministry-initiative-intro">
+                KEITIEM DIGITAL LABS offers free professional website design
+                and development to qualifying Christian non-profit churches,
+                ministries and groups. We believe organisations serving their
+                communities should have access to a professional online
+                presence without the burden of professional design and
+                development fees.
+              </p>
+
+              <h3>What the initiative covers</h3>
+              <ul>
+                <li>Website planning, design and development</li>
+                <li>Responsive pages for mobile, tablet and desktop</li>
+                <li>Church, ministry and organisation information</li>
+                <li>Events, programmes, announcements and media</li>
+                <li>Contact, enquiry and prayer request forms</li>
+                <li>Giving and donation information, where required</li>
+              </ul>
+
+              <h3>What the organisation pays for</h3>
+              <p>
+                Professional design and development fees are waived for
+                qualifying organisations. Third-party provider charges are
+                not included. The organisation remains responsible for its
+                domain registration, hosting, paid integrations, email
+                services and any other external services it chooses to use.
+              </p>
+
+              <h3>Explore international provider pricing</h3>
+              <p>
+                These links allow you to compare domain registration and
+                hosting costs directly with providers. Prices, renewal rates,
+                billing periods, taxes and plan restrictions vary.
+              </p>
+              <ul className="ministry-provider-links">
+                <li>
+                  <a href="https://www.namecheap.com/domains/" target="_blank" rel="noopener noreferrer">
+                    Namecheap — domain pricing ↗
+                  </a>
+                </li>
+                <li>
+                  <a href="https://pricing.registrar.cloudflare.com/" target="_blank" rel="noopener noreferrer">
+                    Cloudflare — domain pricing ↗
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.hostinger.com/pricing" target="_blank" rel="noopener noreferrer">
+                    Hostinger — hosting plans ↗
+                  </a>
+                </li>
+                <li>
+                  <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer">
+                    Vercel — hosting plans ↗
+                  </a>
+                </li>
+              </ul>
+              <p className="ministry-initiative-note">
+                Please note: Vercel&apos;s free Hobby plan is restricted to
+                personal, non-commercial use. Organisations should check
+                the applicable plan terms before choosing a hosting provider.
+              </p>
+
+              <h3>Who can apply?</h3>
+              <p>
+                This initiative is specifically for qualifying Christian
+                non-profit churches, ministries and groups. It does not
+                cover for-profit businesses, including churches or ministries
+                operating as commercial businesses. Eligibility and project
+                scope will be discussed before work begins.
+              </p>
+
+              <Link href="/contact?service=Christian%20non-profit%20Website%20Initiative&message=Hello%20KEITIEM%20DIGITAL%20LABS%2C%20we%20are%20a%20Christian%20non-profit%20church%2C%20ministry%20or%20group%20interested%20in%20your%20website%20initiative.%20Our%20organisation%20is%20%5Borganisation%20name%5D.%20We%20confirm%20that%20we%20operate%20on%20a%20non-profit%20basis.%20Our%20mission%20is%20%5Bdescribe%20our%20mission%20and%20the%20community%20we%20serve%5D.%20We%20need%20help%20with%20%5Bdescribe%20the%20website%2C%20pages%20and%20features%20required%5D.%20Our%20intended%20audience%20is%20%5Bdescribe%20who%20we%20serve%5D.%20We%20would%20appreciate%20discussing%20the%20project%20scope%20and%20the%20third-party%20domain%2C%20hosting%20and%20other%20provider%20costs%20we%20would%20need%20to%20cover." className="button-primary ministry-initiative-button">
+                Enquire about the initiative <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          </div>
             <Link href="/services" className="home-services-all">
               View all services <span aria-hidden="true">↗</span>
             </Link>

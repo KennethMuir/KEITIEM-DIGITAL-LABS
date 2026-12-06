@@ -70,7 +70,7 @@ export default function InnerPage({
           <div className="footer-main">
             <Link href="/" className="brand footer-brand">
               <Image
-                src="/images/keitiem-digital-labs-logo.webp"
+                src="/images/keitiem-digital-labs-logo.png"
                 alt="KEITIEM DIGITAL LABS"
                 width={132}
                 height={132}
@@ -82,6 +82,7 @@ export default function InnerPage({
               <Link href="/web-design">Web Design</Link>
               <Link href="/saas-ecommerce">SaaS / E-Commerce</Link>
               <Link href="/services">Services</Link>
+              <Link href="/nonprofit">Non-Profit Initiative</Link>
               <Link href="/work">Our Work</Link>
               <Link href="/contact">Contact</Link>
             </div>

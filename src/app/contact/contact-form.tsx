@@ -7,12 +7,15 @@ import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 const availableServices = [
   "Web Design",
   "SaaS / E-Commerce",
+  "SaaS Development",
+  "E-commerce Development",
   "Website Care & Maintenance",
   "Digital Marketing & Media Buying",
   "CRM & Lead Management",
   "Content & Brand Management",
   "Business Automation & Integrations",
   "Digital Strategy & Advisory",
+  "Christian non-profit Website Initiative",
   "Something else",
 ];
 
@@ -101,12 +104,15 @@ export default function ContactForm() {
           <option value="">Select a service</option>
           <option>Web Design</option>
           <option>SaaS / E-Commerce</option>
+          <option>SaaS Development</option>
+          <option>E-commerce Development</option>
           <option>Website Care &amp; Maintenance</option>
           <option>Digital Marketing &amp; Media Buying</option>
           <option>CRM &amp; Lead Management</option>
           <option>Content &amp; Brand Management</option>
           <option>Business Automation &amp; Integrations</option>
           <option>Digital Strategy &amp; Advisory</option>
+          <option>Christian non-profit Website Initiative</option>
           <option>Something else</option>
         </select>
       </label>

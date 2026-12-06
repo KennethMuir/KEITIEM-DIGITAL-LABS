@@ -10,6 +10,7 @@ const links = [
   { label: "Web Design", href: "/web-design" },
   { label: "SaaS / E-Commerce", href: "/saas-ecommerce" },
   { label: "Services", href: "/services" },
+  { label: "Non-Profit Initiative", href: "/nonprofit" },
   { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
 ];
@@ -22,7 +23,7 @@ export default function SiteHeader() {
       <div className="nav-container">
         <Link href="/" className="brand" onClick={() => setMenuOpen(false)}>
           <Image
-            src="/images/keitiem-digital-labs-logo.webp"
+            src="/images/keitiem-digital-labs-logo.png"
             alt="KEITIEM DIGITAL LABS"
             width={72}
             height={72}
