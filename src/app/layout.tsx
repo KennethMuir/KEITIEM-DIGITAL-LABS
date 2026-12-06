@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://keitiemdigitallabs.com"),
   title: {
     default: "KEITIEM DIGITAL LABS | Digital Experiences. Smarter Business.",
     template: "%s | KEITIEM DIGITAL LABS",

@@ -2,6 +2,35 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Check, MonitorSmartphone, Search, PanelsTopLeft, Gauge } from "lucide-react";
 import InnerPage from "@/components/inner-page";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Professional Web Design Services in Kenya",
+  description:
+    "KEITIEM DIGITAL LABS designs responsive business websites, landing pages and search-friendly digital experiences for businesses in Kenya and worldwide.",
+  alternates: {
+    canonical: "/web-design",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Professional Web Design Services in Kenya",
+    description:
+      "Explore business website design, responsive development, landing pages and website improvements by KEITIEM DIGITAL LABS.",
+    url: "https://keitiemdigitallabs.com/web-design",
+    siteName: "KEITIEM DIGITAL LABS",
+    type: "website",
+    locale: "en_KE",
+  },
+  twitter: {
+    card: "summary",
+    title: "Professional Web Design Services in Kenya",
+    description:
+      "Responsive business websites and digital experiences by KEITIEM DIGITAL LABS.",
+  },
+};
 
 const services = [
   { icon: PanelsTopLeft, title: "Business websites", text: "Professional websites that communicate your value and turn visitors into enquiries.", image: "/images/velloria-westland-spa-preview.webp", imageAlt: "Velloria Westland Spa website design" },
@@ -87,6 +116,31 @@ export default function WebDesignPage() {
               <li key={item}><Check size={17} /> {item}</li>
             ))}
           </ul>
+        </div>
+      </section>
+      <section className="inner-band">
+        <div className="section-shell split-content">
+          <div>
+            <span className="eyebrow">WHAT YOUR WEBSITE NEEDS</span>
+            <h2>A useful online presence starts with <span className="gradient-text">the right foundations.</span></h2>
+          </div>
+          <div>
+            <p className="large-copy">
+              A business website should do more than look attractive. It should
+              explain what you offer, make important information easy to find
+              and give potential customers a clear next step.
+            </p>
+            <ul className="check-list">
+              <li><Check size={17} /> Clear page structure and navigation</li>
+              <li><Check size={17} /> Responsive layouts for mobile and desktop</li>
+              <li><Check size={17} /> Search-friendly page structure and content</li>
+              <li><Check size={17} /> Contact paths that make enquiries easier</li>
+            </ul>
+            <p>
+              Explore our <Link href="/work" className="text-link">website and digital projects</Link>,
+              or learn about our <Link href="/saas-ecommerce" className="text-link">custom software solutions</Link>.
+            </p>
+          </div>
         </div>
       </section>
       <section className="inner-section section-shell compact-section">

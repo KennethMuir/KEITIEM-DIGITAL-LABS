@@ -2,6 +2,35 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Monitor, ShoppingBag, Workflow } from "lucide-react";
 import InnerPage from "@/components/inner-page";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Web Design and Software Portfolio",
+  description:
+    "Explore KEITIEM DIGITAL LABS projects across business websites, e-commerce experiences, corporate platforms and digital solutions.",
+  alternates: {
+    canonical: "/work",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Web Design and Software Portfolio",
+    description:
+      "View selected website, e-commerce and digital platform projects by KEITIEM DIGITAL LABS.",
+    url: "https://keitiemdigitallabs.com/work",
+    siteName: "KEITIEM DIGITAL LABS",
+    type: "website",
+    locale: "en_KE",
+  },
+  twitter: {
+    card: "summary",
+    title: "Web Design and Software Portfolio",
+    description:
+      "Selected business website, e-commerce and digital platform projects by KEITIEM DIGITAL LABS.",
+  },
+};
 
 const projectTypes = [
   { icon: Monitor, number: "01", title: "Business websites", text: "Brand-led websites, service pages and conversion-focused digital experiences.", tag: "WEB DESIGN" },
@@ -124,8 +153,18 @@ export default function WorkPage() {
           ))}
         </div>
         <div className="portfolio-note">
-          <span className="eyebrow">YOUR PROJECT COULD BE NEXT</span>
-          <h2>Let&apos;s create something worth showcasing.</h2>
+          <span className="eyebrow">EXPLORE WHAT WE DO</span>
+          <h2>Different business needs. Thoughtful digital solutions.</h2>
+          <p>
+            Our work spans business websites, online shopping experiences
+            and digital platforms. The right approach depends on the goals,
+            audience and practical needs of each project.
+          </p>
+          <p>
+            <Link href="/web-design" className="text-link">Explore web design <ArrowUpRight size={17} /></Link>
+            {" · "}
+            <Link href="/saas-ecommerce" className="text-link">Explore SaaS and e-commerce <ArrowUpRight size={17} /></Link>
+          </p>
           <Link href="/contact" className="text-link">Start a conversation <ArrowUpRight size={17} /></Link>
         </div>
       </section>

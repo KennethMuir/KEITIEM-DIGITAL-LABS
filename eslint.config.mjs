@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Historical source backups are not application code.
+    "backups/**",
   ]),
 ]);
 
