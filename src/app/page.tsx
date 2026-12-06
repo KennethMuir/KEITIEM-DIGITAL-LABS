@@ -7,6 +7,23 @@ export default function HomePage() {
     <>
       <SiteHeader />
 
+      <div className="trafficpeak-promo">
+        <div className="trafficpeak-promo-inner">
+          <span className="trafficpeak-promo-message">
+            Want more visitors to your website?
+          </span>
+          <a
+            href="https://panel.trafficpeak.io/sign-up?ref=9a3db801-38ab-4e2f-b9d7-02f203b3bf67"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="trafficpeak-promo-button"
+          >
+            Grow Your Website Traffic
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
       <main className="home-divisions-page">
         <section className="home-divisions section-shell">
           <div className="home-divisions-heading">

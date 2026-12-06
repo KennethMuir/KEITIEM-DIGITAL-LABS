@@ -3978,3 +3978,71 @@ body:has(main > .hero) .cta-panel {
   background-position: center;
   background-repeat: no-repeat;
 }
+
+/* TRAFFICPEAK HOMEPAGE PROMOTION */
+.trafficpeak-promo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 17px 24px;
+  background: linear-gradient(100deg, #142D59, #245BDB 58%, #3B63C8);
+  border-bottom: 1px solid rgba(255,255,255,.16);
+}
+
+.trafficpeak-promo-inner {
+  width: min(1280px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.trafficpeak-promo-message {
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.trafficpeak-promo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 21px;
+  border-radius: 7px;
+  background: #FFFFFF;
+  color: #142D59;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 5px 18px rgba(0,0,0,.18);
+  transition: transform .2s ease, background .2s ease;
+}
+
+.trafficpeak-promo-button:hover {
+  background: #E8EEFF;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .trafficpeak-promo {
+    padding: 15px 20px;
+  }
+
+  .trafficpeak-promo-inner {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .trafficpeak-promo-message {
+    font-size: 13px;
+  }
+
+  .trafficpeak-promo-button {
+    width: 100%;
+    max-width: 320px;
+  }
+}
