@@ -4046,3 +4046,133 @@ body:has(main > .hero) .cta-panel {
     max-width: 320px;
   }
 }
+
+/* HOMEPAGE ADVERTISING PROMOTION */
+.advertise-promo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 34px 24px;
+  background: #F6F8FC;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.advertise-promo-inner {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.advertise-promo-copy {
+  max-width: 720px;
+}
+
+.advertise-promo-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #245BDB;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .13em;
+}
+
+.advertise-promo-copy h2 {
+  margin: 0 0 9px;
+  color: #10172A;
+  font-size: clamp(21px, 3vw, 29px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.advertise-promo-copy p {
+  max-width: 680px;
+  margin: 0;
+  color: #526078;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.advertise-promo-button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 23px;
+  border-radius: 7px;
+  background: #245BDB;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(36,91,219,.18);
+  transition: transform .2s ease, background .2s ease;
+}
+
+.advertise-promo-button:hover {
+  background: #1949B7;
+  transform: translateY(-2px);
+}
+
+/* PUBLIC TOTAL WEBSITE VISITS */
+.total-visits-section {
+  width: 100%;
+  padding: 23px 24px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E8ECF3;
+}
+
+.total-visits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.total-visits-label {
+  color: #64748B;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.total-visits-number {
+  margin: 0;
+  color: #245BDB;
+  font-size: 25px;
+  line-height: 1;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.total-visits-caption {
+  color: #526078;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .advertise-promo {
+    padding: 27px 20px;
+  }
+
+  .advertise-promo-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .advertise-promo-button {
+    width: 100%;
+  }
+
+  .total-visits {
+    gap: 9px;
+  }
+}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
+import TotalVisits from "@/components/total-visits";
 
 export default function HomePage() {
   return (
@@ -22,6 +23,33 @@ export default function HomePage() {
             <span aria-hidden="true">↗</span>
           </a>
         </div>
+      </div>
+
+      <div className="advertise-promo">
+        <div className="advertise-promo-inner">
+          <div className="advertise-promo-copy">
+            <span className="advertise-promo-eyebrow">GROW YOUR REACH</span>
+            <h2>Want to advertise with us?</h2>
+            <p>
+              Put your brand, product or service in front of our audience.
+              Tell us what you would like to promote and our team will get
+              back to you to discuss suitable advertising opportunities.
+            </p>
+          </div>
+          <Link
+            href={`/contact?service=Advertise&message=${encodeURIComponent(
+              "Hello KEITIEM DIGITAL LABS,\n\nI am interested in advertising with you. Please find my initial details below:\n\nBusiness / brand name:\nWebsite or social media link:\nProduct or service I want to promote:\nTarget audience:\nAdvertising goals:\nPreferred advertising placement or format:\nCampaign duration or preferred dates:\nEstimated advertising budget:\n\nPlease share your available advertising opportunities, rates and next steps. I would be happy to discuss the best way to work together.\n\nThank you."
+            )}`}
+            className="advertise-promo-button"
+          >
+            Advertise with us
+            <span aria-hidden="true">↗</span>
+          </Link>
+        </div>
+      </div>
+
+      <div className="total-visits-section">
+        <TotalVisits />
       </div>
 
       <main className="home-divisions-page">
@@ -237,4 +265,3 @@ export default function HomePage() {
     </>
   );
 }
-

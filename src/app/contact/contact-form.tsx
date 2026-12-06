@@ -102,6 +102,7 @@ export default function ContactForm() {
           onChange={(event) => setService(event.target.value)}
         >
           <option value="">Select a service</option>
+          <option>Advertise</option>
           <option>Web Design</option>
           <option>SaaS / E-Commerce</option>
           <option>SaaS Development</option>
