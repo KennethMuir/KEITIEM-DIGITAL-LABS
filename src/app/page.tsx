@@ -55,6 +55,14 @@ export default function HomePage() {
       <main className="home-divisions-page">
         <section className="home-divisions section-shell">
           <div className="home-divisions-heading">
+            <div className="home-market-intro">
+              <p className="home-market-intro-question">
+                Thinking of investing or starting a business in Kenya or East Africa?
+              </p>
+              <p className="home-market-intro-copy">
+                Whether you&apos;re entering a new market, launching a business, or growing an existing venture, we can help you build a compelling digital presence that connects with your audience, earns their trust, and turns interest into opportunity. Tell us what you have in mind, and let&apos;s make it happen.
+              </p>
+            </div>
             <p className="eyebrow">01 / WHAT WE DO</p>
 
             <h1>
