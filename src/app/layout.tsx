@@ -30,6 +30,8 @@ export const metadata: Metadata = {
     "Kenya",
   ],
   openGraph: {
+    url: "https://keitiemdigitallabs.com",
+    siteName: "KEITIEM DIGITAL LABS",
     title: "KEITIEM DIGITAL LABS",
     description:
       "Digital experiences. Smarter business. Websites, SaaS and e-commerce solutions.",

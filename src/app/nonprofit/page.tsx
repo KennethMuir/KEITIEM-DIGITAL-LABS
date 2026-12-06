@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import InnerPage from "@/components/inner-page";
@@ -52,6 +53,32 @@ const externalCosts = [
   "Any other third-party service selected for the project",
 ];
 
+export const metadata: Metadata = {
+  title: "Christian Non-Profit Website Initiative",
+  description:
+    "Discover KEITIEM DIGITAL LABS' special website design and development initiative for qualifying Christian churches, ministries and non-profit organisations in Kenya and worldwide.",
+  alternates: {
+    canonical: "/nonprofit",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Christian Non-Profit Website Initiative",
+    description:
+      "Professional website design and development for qualifying Christian churches, ministries and non-profit organisations.",
+    url: "https://keitiemdigitallabs.com/nonprofit",
+    siteName: "KEITIEM DIGITAL LABS",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Christian Non-Profit Website Initiative",
+    description:
+      "Professional website design and development for qualifying Christian non-profit organisations.",
+  },
+};
 export default function NonprofitPage() {
   return (
     <InnerPage

@@ -1,0 +1,280 @@
+import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowUpRight,
+  Check,
+  Code2,
+  ShoppingBag,
+} from "lucide-react";
+import SiteHeader from "@/components/site-header";
+
+export default function HomePage() {
+  return (
+    <>
+      <SiteHeader />
+
+      <main className="home-v2">
+        <section className="home-v2-hero section-shell">
+          <div className="home-v2-copy">
+            <p className="eyebrow">
+              <span className="status-dot" />
+              DIGITAL DESIGN &amp; TECHNOLOGY
+            </p>
+
+            <h1>
+              We turn ambitious ideas into{" "}
+              <span className="gradient-text">digital experiences.</span>
+            </h1>
+
+            <p className="home-v2-description">
+              From standout business websites to powerful digital
+              platforms, we create technology that helps businesses
+              move forward.
+            </p>
+
+            <div className="home-v2-actions">
+              <Link href="/contact" className="button-primary">
+                Start a project <ArrowUpRight size={17} />
+              </Link>
+              <Link href="/work" className="home-v2-secondary">
+                Explore our work <ArrowUpRight size={16} />
+              </Link>
+            </div>
+
+            <div className="home-v2-proof">
+              <span><Check size={14} /> Purposeful design</span>
+              <span><Check size={14} /> Practical technology</span>
+              <span><Check size={14} /> Built for growth</span>
+            </div>
+          </div>
+
+          <div className="home-v2-visual">
+            <div className="home-v2-visual-glow" />
+
+            <div className="home-v2-main-image">
+              <Image
+                src="/images/velloria-westland-spa-preview.webp"
+                alt="Velloria Westland Spa website design"
+                fill
+                priority
+                sizes="(max-width: 760px) 90vw, 48vw"
+              />
+              <span className="home-v2-image-label">
+                WEB DESIGN / VELLORIA
+              </span>
+            </div>
+
+            <div className="home-v2-floating-image">
+              <Image
+                src="/images/clicknshop-portfolio-preview.png"
+                alt="ClicknShop e-commerce website preview"
+                fill
+                sizes="(max-width: 760px) 48vw, 22vw"
+              />
+            </div>
+
+            <div className="home-v2-visual-caption">
+              <span className="home-v2-caption-dot" />
+              <span>IDEAS, DESIGNED AND BUILT.</span>
+            </div>
+          </div>
+        </section>
+
+        <section className="home-v2-services">
+          <div className="section-shell">
+            <div className="home-v2-section-heading">
+              <div>
+                <p className="eyebrow">01 / WHAT WE DO</p>
+                <h2>
+                  Two disciplines.
+                  <br />
+                  <span className="gradient-text">One digital partner.</span>
+                </h2>
+              </div>
+              <p>
+                Whether you need a stronger online presence or a
+                custom digital solution, we bring design and
+                technology together to make it happen.
+              </p>
+            </div>
+
+            <div className="home-v2-service-grid">
+              <Link
+                href="/web-design"
+                className="home-v2-service-card home-v2-web-card"
+              >
+                <div className="home-v2-service-top">
+                  <span>01 / WEB DESIGN</span>
+                  <span className="home-v2-service-icon">
+                    <Code2 size={23} />
+                  </span>
+                </div>
+
+                <h3>Make your first impression count.</h3>
+                <p>
+                  Modern, responsive websites that communicate
+                  your value, strengthen your brand and turn
+                  visitors into enquiries.
+                </p>
+
+                <ul>
+                  <li>Business &amp; corporate websites</li>
+                  <li>Landing pages &amp; portfolios</li>
+                  <li>UI/UX design &amp; redesigns</li>
+                  <li>Responsive design &amp; SEO</li>
+                </ul>
+
+                <span className="home-v2-service-link">
+                  Explore web design <ArrowUpRight size={18} />
+                </span>
+              </Link>
+
+              <Link
+                href="/saas-ecommerce"
+                className="home-v2-service-card home-v2-platform-card"
+              >
+                <div className="home-v2-service-top">
+                  <span>02 / SAAS &amp; E-COMMERCE</span>
+                  <span className="home-v2-service-icon">
+                    <ShoppingBag size={23} />
+                  </span>
+                </div>
+
+                <h3>Build smarter ways to work.</h3>
+                <p>
+                  Purpose-built applications and commerce
+                  platforms that simplify operations and create
+                  better customer experiences.
+                </p>
+
+                <ul>
+                  <li>Custom SaaS applications</li>
+                  <li>E-commerce &amp; online stores</li>
+                  <li>Business management systems</li>
+                  <li>Automation &amp; integrations</li>
+                </ul>
+
+                <span className="home-v2-service-link">
+                  Explore digital solutions <ArrowUpRight size={18} />
+                </span>
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="home-v2-work section-shell">
+          <div className="home-v2-work-heading">
+            <div>
+              <p className="eyebrow">02 / SELECTED WORK</p>
+              <h2>
+                Built with purpose.
+                <br />
+                <span className="gradient-text">Designed to stand out.</span>
+              </h2>
+            </div>
+            <Link href="/work" className="home-v2-work-link">
+              View all projects <ArrowUpRight size={17} />
+            </Link>
+          </div>
+
+          <div className="home-v2-project-grid">
+            <Link href="/work" className="home-v2-project">
+              <div className="home-v2-project-image">
+                <Image
+                  src="/images/velloria-westland-spa-preview.webp"
+                  alt="Velloria Westland Spa website"
+                  fill
+                  sizes="(max-width: 760px) 90vw, 45vw"
+                />
+                <span className="home-v2-project-arrow">
+                  <ArrowUpRight size={21} />
+                </span>
+              </div>
+              <div className="home-v2-project-meta">
+                <div>
+                  <h3>Velloria Westland Spa</h3>
+                  <p>Website design &amp; development</p>
+                </div>
+                <span>WEB DESIGN</span>
+              </div>
+            </Link>
+
+            <Link href="/work" className="home-v2-project">
+              <div className="home-v2-project-image">
+                <Image
+                  src="/images/clicknshop-portfolio-preview.png"
+                  alt="ClicknShop e-commerce website"
+                  fill
+                  sizes="(max-width: 760px) 90vw, 45vw"
+                />
+                <span className="home-v2-project-arrow">
+                  <ArrowUpRight size={21} />
+                </span>
+              </div>
+              <div className="home-v2-project-meta">
+                <div>
+                  <h3>ClicknShop</h3>
+                  <p>E-commerce experience</p>
+                </div>
+                <span>DIGITAL COMMERCE</span>
+              </div>
+            </Link>
+          </div>
+        </section>
+
+        <section className="home-v2-cta section-shell">
+          <div className="home-v2-cta-panel">
+            <span className="eyebrow">HAVE AN IDEA? LET'S BUILD IT.</span>
+            <h2>
+              Your next move
+              <br />
+              starts <span className="gradient-text">here.</span>
+            </h2>
+            <p>
+              Tell us what you are working towards. Let's create
+              something useful, distinctive and built for what comes next.
+            </p>
+            <Link href="/contact" className="button-primary">
+              Let's talk <ArrowUpRight size={17} />
+            </Link>
+            <span className="home-v2-cta-decoration" />
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer home-v2-footer">
+        <div className="section-shell">
+          <div className="footer-main">
+            <Link href="/" className="brand footer-brand">
+              <Image
+                src="/images/keitiem-digital-labs-logo.webp"
+                alt="KEITIEM DIGITAL LABS"
+                width={132}
+                height={132}
+                className="brand-logo footer-brand-logo"
+              />
+            </Link>
+
+            <p>Digital experiences.<br />Smarter business.</p>
+
+            <div className="footer-links">
+              <Link href="/web-design">Web Design</Link>
+              <Link href="/saas-ecommerce">SaaS / E-Commerce</Link>
+              <Link href="/work">Our Work</Link>
+              <Link href="/contact">Contact</Link>
+            </div>
+
+            <Link href="/contact" className="footer-contact">
+              Start a conversation <ArrowUpRight size={16} />
+            </Link>
+          </div>
+
+          <div className="footer-bottom">
+            <span>© 2026 KEITIEM DIGITAL LABS. ALL RIGHTS RESERVED.</span>
+            <span>MADE FOR WHAT'S NEXT <span className="blue-period">✳</span></span>
+          </div>
+        </div>
+      </footer>
+    </>
+  );
+}
