@@ -2536,7 +2536,7 @@ body:has(main > .hero) .cta-panel {
 }
 
 .home-divisions {
-  padding-top: clamp(76px, 10vw, 132px);
+  padding-top: clamp(18px, 2.5vw, 32px);
   padding-bottom: clamp(80px, 10vw, 132px);
 }
 
@@ -2866,7 +2866,7 @@ body:has(main > .hero) .cta-panel {
 
 @media (max-width: 760px) {
   .home-divisions {
-    padding-top: 76px;
+    padding-top: 18px;
     padding-bottom: 82px;
   }
 
@@ -4213,5 +4213,86 @@ body:has(main > .hero) .cta-panel {
   .home-market-intro-copy {
     font-size: .95rem;
     line-height: 1.8;
+  }
+}
+
+/* COMPACT ADVERTISING BANNER WITH INTEGRATED VISIT COUNTER */
+.advertise-promo {
+  padding: 22px 20px;
+}
+
+.advertise-promo-inner {
+  width: min(880px, 100%);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  text-align: center;
+}
+
+.advertise-promo-copy {
+  max-width: 700px;
+}
+
+.advertise-promo-eyebrow {
+  margin-bottom: 5px;
+}
+
+.advertise-promo-copy h2 {
+  margin-bottom: 7px;
+  font-size: clamp(19px, 2.2vw, 23px);
+}
+
+.advertise-promo-copy p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.advertise-promo-button {
+  padding: 11px 20px;
+}
+
+.advertise-promo-visits {
+  width: fit-content;
+  min-width: 170px;
+  padding-top: 11px;
+  border-top: 1px solid #E2E8F0;
+}
+
+.advertise-promo-visits .total-visits {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.advertise-promo-visits .total-visits-label {
+  font-size: 9px;
+  letter-spacing: .13em;
+}
+
+.advertise-promo-visits .total-visits-number {
+  font-size: 21px;
+}
+
+.advertise-promo-visits .total-visits-caption {
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .advertise-promo {
+    padding: 20px 18px;
+  }
+
+  .advertise-promo-inner {
+    align-items: center;
+    gap: 12px;
+  }
+
+  .advertise-promo-button {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .advertise-promo-visits {
+    padding-top: 10px;
   }
 }

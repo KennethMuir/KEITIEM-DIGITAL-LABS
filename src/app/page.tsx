@@ -45,11 +45,10 @@ export default function HomePage() {
             Advertise with us
             <span aria-hidden="true">↗</span>
           </Link>
+          <div className="advertise-promo-visits">
+            <TotalVisits />
+          </div>
         </div>
-      </div>
-
-      <div className="total-visits-section">
-        <TotalVisits />
       </div>
 
       <main className="home-divisions-page">
