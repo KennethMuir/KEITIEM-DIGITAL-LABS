@@ -56,6 +56,7 @@ export default function SiteFooter() {
         </div>
         <div className="footer-bottom">
           <span>© 2026 KEITIEM DIGITAL LABS. ALL RIGHTS RESERVED.</span>
+          <span>Created by KEITIEM Digital Labs</span>
           <span>MADE FOR WHAT&apos;S NEXT <span className="blue-period">✳</span></span>
         </div>
       </div>
