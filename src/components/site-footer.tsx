@@ -25,6 +25,30 @@ export default function SiteFooter() {
             <Link href="/work">Our Work</Link>
             <Link href="/contact">Contact</Link>
             <a href="https://trafficpeak.io">Boost Your Website Traffic with TrafficPeak</a>
+            <a
+              href="https://www.linkedin.com/company/keitiem-digital-labs/posts/?viewAsMember=true"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="KEITIEM DIGITAL LABS on LinkedIn"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://www.facebook.com/keitiemdigitallabs"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="KEITIEM DIGITAL LABS on Facebook"
+            >
+              Facebook
+            </a>
+            <a
+              href="https://www.instagram.com/keitiemdigitallabs"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="KEITIEM DIGITAL LABS on Instagram"
+            >
+              Instagram
+            </a>
           </div>
           <Link href="/contact" className="footer-contact">
             Start a conversation <ArrowUpRight size={16} />
