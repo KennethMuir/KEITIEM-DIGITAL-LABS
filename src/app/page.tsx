@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
@@ -27,26 +28,68 @@ export default function HomePage() {
 
       <div className="advertise-promo">
         <div className="advertise-promo-inner">
-          <div className="advertise-promo-copy">
-            <span className="advertise-promo-eyebrow">GROW YOUR REACH</span>
-            <h2>Want to advertise with us?</h2>
-            <p>
-              Put your brand, product or service in front of our audience.
-              Tell us what you would like to promote and our team will get
-              back to you to discuss suitable advertising opportunities.
-            </p>
+          <div className="advertise-book-card">
+            <Image
+              src="/images/being-black-neon-futures.jpg"
+              alt="Being Black: Neon Futures book cover"
+              width={450}
+              height={650}
+              sizes="150px"
+              className="advertise-book-cover"
+            />
+            <a
+              href="https://a.co/d/05elz9fR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="advertise-book-buy"
+              aria-label="Buy featured book 1 on Amazon"
+            >
+              Buy <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <Link
-            href={`/contact?service=Advertise&message=${encodeURIComponent(
-              "Hello KEITIEM DIGITAL LABS,\n\nI am interested in advertising with you. Please find my initial details below:\n\nBusiness / brand name:\nWebsite or social media link:\nProduct or service I want to promote:\nTarget audience:\nAdvertising goals:\nPreferred advertising placement or format:\nCampaign duration or preferred dates:\nEstimated advertising budget:\n\nPlease share your available advertising opportunities, rates and next steps. I would be happy to discuss the best way to work together.\n\nThank you."
-            )}`}
-            className="advertise-promo-button"
-          >
-            Advertise with us
-            <span aria-hidden="true">↗</span>
-          </Link>
-          <div className="advertise-promo-visits">
-            <TotalVisits />
+
+          <div className="advertise-promo-content">
+            <div className="advertise-promo-copy">
+              <span className="advertise-promo-eyebrow">GROW YOUR REACH</span>
+              <h2>Want to advertise with us?</h2>
+              <p>
+                Put your brand, product or service in front of our audience.
+                Tell us what you would like to promote and our team will get
+                back to you to discuss suitable advertising opportunities.
+              </p>
+            </div>
+            <Link
+              href={`/contact?service=Advertise&message=${encodeURIComponent(
+                "Hello KEITIEM DIGITAL LABS,\n\nI am interested in advertising with you. Please find my initial details below:\n\nBusiness / brand name:\nWebsite or social media link:\nProduct or service I want to promote:\nTarget audience:\nAdvertising goals:\nPreferred advertising placement or format:\nCampaign duration or preferred dates:\nEstimated advertising budget:\n\nPlease share your available advertising opportunities, rates and next steps. I would be happy to discuss the best way to work together.\n\nThank you."
+              )}`}
+              className="advertise-promo-button"
+            >
+              Advertise with us
+              <span aria-hidden="true">↗</span>
+            </Link>
+            <div className="advertise-promo-visits">
+              <TotalVisits />
+            </div>
+          </div>
+
+          <div className="advertise-book-card">
+            <Image
+              src="/images/abominable-cat-headed-chaos.jpg"
+              alt="Abominable: Cat-Headed Chaos book cover"
+              width={450}
+              height={650}
+              sizes="150px"
+              className="advertise-book-cover"
+            />
+            <a
+              href="https://a.co/d/01bVyqbW"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="advertise-book-buy"
+              aria-label="Buy featured book 2 on Amazon"
+            >
+              Buy <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </div>

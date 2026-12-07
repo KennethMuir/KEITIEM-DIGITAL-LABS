@@ -4296,3 +4296,139 @@ body:has(main > .hero) .cta-panel {
     padding-top: 10px;
   }
 }
+
+/* TWO FEATURED BOOKS IN GROW YOUR REACH BANNER */
+.advertise-promo-inner {
+  width: min(1120px, 100%);
+  display: grid;
+  grid-template-columns: minmax(115px, 0.7fr) minmax(0, 2.4fr) minmax(115px, 0.7fr);
+  align-items: center;
+  gap: clamp(16px, 3vw, 34px);
+  text-align: center;
+}
+
+.advertise-promo-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+}
+
+.advertise-promo-content .advertise-promo-copy {
+  max-width: 700px;
+}
+
+.advertise-book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.advertise-book-art {
+  width: 100%;
+  max-width: 142px;
+  min-height: 112px;
+  padding: 15px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #34466B;
+  border-radius: 5px 9px 9px 5px;
+  background: linear-gradient(145deg, #172746, #245BDB);
+  box-shadow: 4px 5px 0 #D5DCE9, 6px 7px 12px rgb(16 23 42 / 13%);
+  color: #FFFFFF;
+}
+
+.advertise-book-art-second {
+  background: linear-gradient(145deg, #173D38, #19A88C);
+  border-color: #245E55;
+}
+
+.advertise-book-art > span:first-child {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .2em;
+  opacity: .8;
+}
+
+.advertise-book-art strong {
+  font-size: clamp(13px, 1.5vw, 18px);
+  line-height: 1.1;
+  letter-spacing: .06em;
+}
+
+.advertise-book-art-line {
+  width: 35px;
+  height: 2px;
+  background: #FFFFFF;
+  opacity: .75;
+}
+
+.advertise-book-buy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 92px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background: #245BDB;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.advertise-book-buy:hover {
+  background: #1949B7;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .advertise-promo-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 14px;
+  }
+
+  .advertise-promo-content {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .advertise-book-card {
+    grid-row: 2;
+  }
+
+  .advertise-book-art {
+    max-width: 150px;
+    min-height: 105px;
+  }
+}
+/* REAL BOOK COVERS IN GROW YOUR REACH BANNER */
+.advertise-book-cover {
+  display: block;
+  width: 150px;
+  height: 220px;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 5px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+}
+
+.advertise-book-card {
+  align-items: center;
+}
+
+@media (max-width: 700px) {
+  .advertise-book-cover {
+    width: 125px;
+    height: 185px;
+  }
+}
