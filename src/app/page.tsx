@@ -9,113 +9,32 @@ export default function HomePage() {
     <>
       <SiteHeader />
 
-      <div className="trafficpeak-promo">
-        <div className="trafficpeak-promo-inner">
-          <span className="trafficpeak-promo-message">
-            Want more visitors to your website?
-          </span>
-          <a
-            href="https://panel.trafficpeak.io/sign-up?ref=9a3db801-38ab-4e2f-b9d7-02f203b3bf67"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="trafficpeak-promo-button"
-          >
-            Grow Your Website Traffic
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-
-      <div className="advertise-promo">
-        <div className="advertise-promo-inner">
-          <div className="advertise-book-card">
-            <Image
-              src="/images/being-black-neon-futures.jpg"
-              alt="Being Black: Neon Futures book cover"
-              width={450}
-              height={650}
-              sizes="150px"
-              className="advertise-book-cover"
-            />
-            <a
-              href="https://a.co/d/05elz9fR"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="advertise-book-buy"
-              aria-label="Buy featured book 1 on Amazon"
-            >
-              Buy <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-
-          <div className="advertise-promo-content">
-            <div className="advertise-promo-copy">
-              <span className="advertise-promo-eyebrow">GROW YOUR REACH</span>
-              <h2>Want to advertise with us?</h2>
-              <p>
-                Put your brand, product or service in front of our audience.
-                Tell us what you would like to promote and our team will get
-                back to you to discuss suitable advertising opportunities.
-              </p>
-            </div>
-            <Link
-              href={`/contact?service=Advertise&message=${encodeURIComponent(
-                "Hello KEITIEM DIGITAL LABS,\n\nI am interested in advertising with you. Please find my initial details below:\n\nBusiness / brand name:\nWebsite or social media link:\nProduct or service I want to promote:\nTarget audience:\nAdvertising goals:\nPreferred advertising placement or format:\nCampaign duration or preferred dates:\nEstimated advertising budget:\n\nPlease share your available advertising opportunities, rates and next steps. I would be happy to discuss the best way to work together.\n\nThank you."
-              )}`}
-              className="advertise-promo-button"
-            >
-              Advertise with us
-              <span aria-hidden="true">↗</span>
-            </Link>
-            <div className="advertise-promo-visits">
-              <TotalVisits />
-            </div>
-          </div>
-
-          <div className="advertise-book-card">
-            <Image
-              src="/images/abominable-cat-headed-chaos.jpg"
-              alt="Abominable: Cat-Headed Chaos book cover"
-              width={450}
-              height={650}
-              sizes="150px"
-              className="advertise-book-cover"
-            />
-            <a
-              href="https://a.co/d/01bVyqbW"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="advertise-book-buy"
-              aria-label="Buy featured book 2 on Amazon"
-            >
-              Buy <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <main className="home-divisions-page">
+<main className="home-divisions-page">
         <section className="home-divisions section-shell">
           <div className="home-divisions-heading">
             <div className="home-market-intro">
               <p className="home-market-intro-question">
-                Thinking of investing or starting a business in Kenya or East Africa?
+                DIGITAL SOLUTIONS FOR AMBITIOUS BUSINESSES
               </p>
               <p className="home-market-intro-copy">
-                Whether you&apos;re entering a new market, launching a business, or growing an existing venture, we can help you build a compelling digital presence that connects with your audience, earns their trust, and turns interest into opportunity. Tell us what you have in mind, and let&apos;s make it happen.
+                From Kenya to the global market, we design and develop websites,
+                e-commerce platforms, custom software and business systems that
+                help organisations launch, operate smarter and grow. We turn
+                business challenges into practical digital solutions built
+                around your goals.
               </p>
             </div>
             <p className="eyebrow">01 / WHAT WE DO</p>
 
             <h1>
-              Two ways to make
-              <br />
-              your next move count.
+              We build digital solutions that move businesses forward.
             </h1>
 
             <p className="home-divisions-intro">
-              Different challenges. One commitment: creating digital
-              solutions that make a real difference to your business.
+              From high-performing websites to custom software, e-commerce
+              platforms and integrated business systems, we create technology
+              that helps businesses work better, serve customers and pursue
+              new opportunities.
             </p>
           </div>
 
@@ -164,6 +83,56 @@ export default function HomePage() {
               </span>
             </Link>
           </div>
+
+          <section className="home-industries">
+            <div className="home-industries-heading">
+              <p className="eyebrow">02 / INDUSTRIES WE SERVE</p>
+              <h2>Digital solutions shaped around your industry.</h2>
+              <p>
+                Every business has different demands. We create digital
+                experiences and systems that respond to the way your industry
+                operates and the people it serves.
+              </p>
+            </div>
+
+            <div className="home-industries-grid">
+              <article className="home-industry-card">
+                <span className="home-industry-number">01</span>
+                <h3>Real Estate &amp; Property</h3>
+                <p>
+                  Property websites, listing platforms, lead generation
+                  experiences and property management systems.
+                </p>
+              </article>
+
+              <article className="home-industry-card">
+                <span className="home-industry-number">02</span>
+                <h3>Hospitality &amp; Lifestyle</h3>
+                <p>
+                  Digital experiences for hotels, restaurants, wellness
+                  brands and service-based businesses.
+                </p>
+              </article>
+
+              <article className="home-industry-card">
+                <span className="home-industry-number">03</span>
+                <h3>Retail &amp; E-Commerce</h3>
+                <p>
+                  Online stores, product catalogues, payment experiences
+                  and order management solutions.
+                </p>
+              </article>
+
+              <article className="home-industry-card">
+                <span className="home-industry-number">04</span>
+                <h3>Professional &amp; Enterprise</h3>
+                <p>
+                  Corporate websites, internal business systems,
+                  workflow automation and integrations.
+                </p>
+              </article>
+            </div>
+          </section>
 
           <div className="home-additional-services">
             <div className="home-additional-heading">
@@ -311,7 +280,93 @@ export default function HomePage() {
           </div>
         </section>
       </main>
-      <SiteFooter />
+
+<div className="trafficpeak-promo">
+        <div className="trafficpeak-promo-inner">
+          <span className="trafficpeak-promo-message">
+            Want more visitors to your website?
+          </span>
+          <a
+            href="https://panel.trafficpeak.io/sign-up?ref=9a3db801-38ab-4e2f-b9d7-02f203b3bf67"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="trafficpeak-promo-button"
+          >
+            Grow Your Website Traffic
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+<div className="advertise-promo">
+        <div className="advertise-promo-inner">
+          <div className="advertise-book-card">
+            <Image
+              src="/images/being-black-neon-futures.jpg"
+              alt="Being Black: Neon Futures book cover"
+              width={450}
+              height={650}
+              sizes="150px"
+              className="advertise-book-cover"
+            />
+            <a
+              href="https://a.co/d/05elz9fR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="advertise-book-buy"
+              aria-label="Buy featured book 1 on Amazon"
+            >
+              Buy <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div className="advertise-promo-content">
+            <div className="advertise-promo-copy">
+              <span className="advertise-promo-eyebrow">GROW YOUR REACH</span>
+              <h2>Want to advertise with us?</h2>
+              <p>
+                Put your brand, product or service in front of our audience.
+                Tell us what you would like to promote and our team will get
+                back to you to discuss suitable advertising opportunities.
+              </p>
+            </div>
+            <Link
+              href={`/contact?service=Advertise&message=${encodeURIComponent(
+                "Hello KEITIEM DIGITAL LABS,\n\nI am interested in advertising with you. Please find my initial details below:\n\nBusiness / brand name:\nWebsite or social media link:\nProduct or service I want to promote:\nTarget audience:\nAdvertising goals:\nPreferred advertising placement or format:\nCampaign duration or preferred dates:\nEstimated advertising budget:\n\nPlease share your available advertising opportunities, rates and next steps. I would be happy to discuss the best way to work together.\n\nThank you."
+              )}`}
+              className="advertise-promo-button"
+            >
+              Advertise with us
+              <span aria-hidden="true">↗</span>
+            </Link>
+            <div className="advertise-promo-visits">
+              <TotalVisits />
+            </div>
+          </div>
+
+          <div className="advertise-book-card">
+            <Image
+              src="/images/abominable-cat-headed-chaos.jpg"
+              alt="Abominable: Cat-Headed Chaos book cover"
+              width={450}
+              height={650}
+              sizes="150px"
+              className="advertise-book-cover"
+            />
+            <a
+              href="https://a.co/d/01bVyqbW"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="advertise-book-buy"
+              aria-label="Buy featured book 2 on Amazon"
+            >
+              Buy <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+<SiteFooter />
     </>
   );
 }

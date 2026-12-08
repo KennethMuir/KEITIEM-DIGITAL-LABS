@@ -4432,3 +4432,131 @@ body:has(main > .hero) .cta-panel {
     height: 185px;
   }
 }
+
+/* KEITIEM HOMEPAGE INDUSTRY SOLUTIONS */
+
+.home-industries {
+  position: relative;
+  z-index: 1;
+  margin-top: 112px;
+}
+
+.home-industries-heading {
+  max-width: 680px;
+  margin-bottom: 36px;
+}
+
+.home-industries-heading h2 {
+  margin: 15px 0;
+  color: #F5F7FB;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.home-industries-heading > p:last-child {
+  max-width: 590px;
+  color: #B8C2D1;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.home-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.home-industry-card {
+  min-width: 0;
+  padding: 28px 24px;
+  border: 1px solid rgba(148, 171, 210, .16);
+  border-radius: 16px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, .065),
+    rgba(255, 255, 255, .025)
+  );
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    background .25s ease;
+}
+
+.home-industry-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(80, 137, 255, .48);
+  background: linear-gradient(
+    145deg,
+    rgba(36, 91, 219, .15),
+    rgba(255, 255, 255, .035)
+  );
+}
+
+.home-industry-number {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #7EA8FF;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.home-industry-card h3 {
+  margin: 0 0 14px;
+  color: #F5F7FB;
+  font-size: 1.12rem;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+
+.home-industry-card p {
+  margin: 0;
+  color: #B8C2D1;
+  font-size: .91rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 1000px) {
+  .home-industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .home-industries {
+    margin-top: 76px;
+  }
+
+  .home-industries-heading {
+    margin-bottom: 26px;
+  }
+
+  .home-industries-grid {
+    gap: 14px;
+  }
+
+  .home-industry-card {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-industries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-industry-number {
+    margin-bottom: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-industry-card {
+    transition: none;
+  }
+
+  .home-industry-card:hover {
+    transform: none;
+  }
+}
