@@ -1,9 +1,38 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { Metadata } from "next";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import TotalVisits from "@/components/total-visits";
 
+
+export const metadata: Metadata = {
+  title: "Web Design, SaaS & Digital Solutions Company in Kenya",
+  description:
+    "KEITIEM DIGITAL LABS builds professional websites, custom SaaS platforms, e-commerce solutions and business systems for organisations in Kenya and worldwide.",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Web Design, SaaS & Digital Solutions Company in Kenya",
+    description:
+      "Websites, SaaS platforms, e-commerce and practical digital solutions that help businesses operate smarter and grow.",
+    url: "https://keitiemdigitallabs.com/",
+    siteName: "KEITIEM DIGITAL LABS",
+    type: "website",
+    locale: "en_KE",
+  },
+  twitter: {
+    card: "summary",
+    title: "Web Design, SaaS & Digital Solutions Company in Kenya",
+    description:
+      "Websites, SaaS, e-commerce and business systems for organisations in Kenya and worldwide.",
+  },
+};
 export default function HomePage() {
   return (
     <>
@@ -11,19 +40,19 @@ export default function HomePage() {
 
 <main className="home-divisions-page">
         <section className="home-divisions section-shell">
+          <div className="home-market-intro">
+            <p className="home-market-intro-question">
+              DIGITAL SOLUTIONS FOR AMBITIOUS BUSINESSES
+            </p>
+                        <p className="home-market-intro-copy">
+              From Kenya to the global market, we help startups, entrepreneurs, SMEs
+              and established organisations turn business ideas and challenges into
+              practical digital solutions. We design and develop websites, e-commerce
+              platforms, custom software and business systems that help businesses
+              launch, operate smarter, serve customers and grow.
+            </p>
+          </div>
           <div className="home-divisions-heading">
-            <div className="home-market-intro">
-              <p className="home-market-intro-question">
-                DIGITAL SOLUTIONS FOR AMBITIOUS BUSINESSES
-              </p>
-              <p className="home-market-intro-copy">
-                From Kenya to the global market, we design and develop websites,
-                e-commerce platforms, custom software and business systems that
-                help organisations launch, operate smarter and grow. We turn
-                business challenges into practical digital solutions built
-                around your goals.
-              </p>
-            </div>
             <p className="eyebrow">01 / WHAT WE DO</p>
 
             <h1>
@@ -36,6 +65,7 @@ export default function HomePage() {
               that helps businesses work better, serve customers and pursue
               new opportunities.
             </p>
+
           </div>
 
           <div className="home-division-grid">
@@ -96,47 +126,45 @@ export default function HomePage() {
             </div>
 
             <div className="home-industries-grid">
-              <article className="home-industry-card">
+              <Link href="/real-estate" className="home-industry-card">
                 <span className="home-industry-number">01</span>
                 <h3>Real Estate &amp; Property</h3>
                 <p>
                   Property websites, listing platforms, lead generation
                   experiences and property management systems.
                 </p>
-              </article>
+              </Link>
 
-              <article className="home-industry-card">
-                <span className="home-industry-number">02</span>
+              <Link href="/hospitality-lifestyle" className="home-industry-card"><span className="home-industry-number">02</span>
                 <h3>Hospitality &amp; Lifestyle</h3>
                 <p>
                   Digital experiences for hotels, restaurants, wellness
                   brands and service-based businesses.
-                </p>
-              </article>
+                </p></Link>
 
-              <article className="home-industry-card">
+              <Link href="/retail-ecommerce" className="home-industry-card">
                 <span className="home-industry-number">03</span>
                 <h3>Retail &amp; E-Commerce</h3>
                 <p>
                   Online stores, product catalogues, payment experiences
                   and order management solutions.
                 </p>
-              </article>
+              </Link>
 
-              <article className="home-industry-card">
+              <Link href="/professional-enterprise" className="home-industry-card">
                 <span className="home-industry-number">04</span>
                 <h3>Professional &amp; Enterprise</h3>
                 <p>
                   Corporate websites, internal business systems,
                   workflow automation and integrations.
                 </p>
-              </article>
+              </Link>
             </div>
           </section>
 
           <div className="home-additional-services">
             <div className="home-additional-heading">
-              <p className="eyebrow">02 / ADDITIONAL SERVICES</p>
+              <p className="eyebrow">03 / ADDITIONAL SERVICES</p>
               <h2>More ways to move your business forward.</h2>
               <p>
                 Practical digital support for the everyday challenges
@@ -195,91 +223,196 @@ export default function HomePage() {
             </div>
 
           <div className="ministry-initiative">
-            <div className="ministry-initiative-copy">
-              <p className="ministry-initiative-eyebrow">A SPECIAL INITIATIVE / FAITH &amp; COMMUNITY</p>
-              <h2>Websites for Christian Non-Profits.</h2>
-              <p className="ministry-initiative-intro">
-                KEITIEM DIGITAL LABS offers free professional website design
-                and development to qualifying Christian non-profit churches,
-                ministries and groups. We believe organisations serving their
-                communities should have access to a professional online
-                presence without the burden of professional design and
-                development fees.
-              </p>
-
-              <h3>What the initiative covers</h3>
-              <ul>
-                <li>Website planning, design and development</li>
-                <li>Responsive pages for mobile, tablet and desktop</li>
-                <li>Church, ministry and organisation information</li>
-                <li>Events, programmes, announcements and media</li>
-                <li>Contact, enquiry and prayer request forms</li>
-                <li>Giving and donation information, where required</li>
-              </ul>
-
-              <h3>What the organisation pays for</h3>
-              <p>
-                Professional design and development fees are waived for
-                qualifying organisations. Third-party provider charges are
-                not included. The organisation remains responsible for its
-                domain registration, hosting, paid integrations, email
-                services and any other external services it chooses to use.
-              </p>
-
-              <h3>Explore international provider pricing</h3>
-              <p>
-                These links allow you to compare domain registration and
-                hosting costs directly with providers. Prices, renewal rates,
-                billing periods, taxes and plan restrictions vary.
-              </p>
-              <ul className="ministry-provider-links">
-                <li>
-                  <a href="https://www.namecheap.com/domains/" target="_blank" rel="noopener noreferrer">
-                    Namecheap — domain pricing ↗
-                  </a>
-                </li>
-                <li>
-                  <a href="https://pricing.registrar.cloudflare.com/" target="_blank" rel="noopener noreferrer">
-                    Cloudflare — domain pricing ↗
-                  </a>
-                </li>
-                <li>
-                  <a href="https://www.hostinger.com/pricing" target="_blank" rel="noopener noreferrer">
-                    Hostinger — hosting plans ↗
-                  </a>
-                </li>
-                <li>
-                  <a href="https://vercel.com/pricing" target="_blank" rel="noopener noreferrer">
-                    Vercel — hosting plans ↗
-                  </a>
-                </li>
-              </ul>
-              <p className="ministry-initiative-note">
-                Please note: Vercel&apos;s free Hobby plan is restricted to
-                personal, non-commercial use. Organisations should check
-                the applicable plan terms before choosing a hosting provider.
-              </p>
-
-              <h3>Who can apply?</h3>
-              <p>
-                This initiative is specifically for qualifying Christian
-                non-profit churches, ministries and groups. It does not
-                cover for-profit businesses, including churches or ministries
-                operating as commercial businesses. Eligibility and project
-                scope will be discussed before work begins.
-              </p>
-
-              <Link href="/contact?service=Christian%20non-profit%20Website%20Initiative&message=Hello%20KEITIEM%20DIGITAL%20LABS%2C%20we%20are%20a%20Christian%20non-profit%20church%2C%20ministry%20or%20group%20interested%20in%20your%20website%20initiative.%20Our%20organisation%20is%20%5Borganisation%20name%5D.%20We%20confirm%20that%20we%20operate%20on%20a%20non-profit%20basis.%20Our%20mission%20is%20%5Bdescribe%20our%20mission%20and%20the%20community%20we%20serve%5D.%20We%20need%20help%20with%20%5Bdescribe%20the%20website%2C%20pages%20and%20features%20required%5D.%20Our%20intended%20audience%20is%20%5Bdescribe%20who%20we%20serve%5D.%20We%20would%20appreciate%20discussing%20the%20project%20scope%20and%20the%20third-party%20domain%2C%20hosting%20and%20other%20provider%20costs%20we%20would%20need%20to%20cover." className="button-primary ministry-initiative-button">
-                Enquire about the initiative <span aria-hidden="true">↗</span>
-              </Link>
-            </div>
-          </div>
+  <div className="ministry-initiative-copy">
+    <p className="ministry-initiative-eyebrow">A SPECIAL INITIATIVE / FAITH &amp; COMMUNITY</p>
+    <h2>Websites for Christian Non-Profits.</h2>
+    <p className="ministry-initiative-intro">
+      Professional website design and development for qualifying churches,
+      ministries and Christian organisations.
+    </p>
+  </div>
+  <Link href="/nonprofit" className="button-primary ministry-initiative-button">
+    Explore the initiative <span aria-hidden="true">↗</span>
+  </Link>
+</div>
             <Link href="/services" className="home-services-all">
               View all services <span aria-hidden="true">↗</span>
             </Link>
           </div>
+
+          <section className="home-selected-work">
+            <div className="home-selected-heading">
+              <div>
+                <p className="eyebrow">04 / SELECTED WORK</p>
+                <h2>Digital experiences built for real business needs.</h2>
+              </div>
+              <p>
+                Explore a selection of websites and digital platforms
+                designed and developed for different industries.
+              </p>
+            </div>
+
+            <div className="home-selected-grid">
+              <article className="home-selected-card">
+                <Link href="/work" className="home-selected-visual">
+                  <Image
+                    src="/images/clicknshop-portfolio-preview.png"
+                    alt="ClickNShop e-commerce storefront preview"
+                    fill
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                </Link>
+                <div className="home-selected-content">
+                  <span className="home-selected-category">E-COMMERCE</span>
+                  <h3>ClickNShop</h3>
+                  <p>
+                    An e-commerce storefront designed around product
+                    discovery and the online shopping experience.
+                  </p>
+                  <Link href="/work" className="home-selected-link">
+                    Explore project <span aria-hidden="true">↗</span>
+                  </Link>
+                </div>
+              </article>
+
+              <article className="home-selected-card">
+                <a
+                  href="https://corporate-documentation-and-trainin.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="home-selected-visual"
+                >
+                  <Image
+                    src="/images/nexus-documentation-preview.webp"
+                    alt="Nexus Documentation website preview"
+                    fill
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                </a>
+                <div className="home-selected-content">
+                  <span className="home-selected-category">CORPORATE PLATFORM</span>
+                  <h3>Nexus Documentation</h3>
+                  <p>
+                    A professional digital platform for corporate
+                    documentation and training services.
+                  </p>
+                  <a
+                    href="https://corporate-documentation-and-trainin.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="home-selected-link"
+                  >
+                    Visit website <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+
+              <article className="home-selected-card">
+                <a
+                  href="https://nairobi-westlandsspa.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="home-selected-visual"
+                >
+                  <Image
+                    src="/images/nairobi-westlands-spa-preview.webp"
+                    alt="Nairobi Westlands Spa website preview"
+                    fill
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                </a>
+                <div className="home-selected-content">
+                  <span className="home-selected-category">HOSPITALITY &amp; WELLNESS</span>
+                  <h3>Nairobi Westlands Spa</h3>
+                  <p>
+                    A refined online presence for a spa, presenting its
+                    services and customer experience.
+                  </p>
+                  <a
+                    href="https://nairobi-westlandsspa.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="home-selected-link"
+                  >
+                    Visit website <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div className="home-selected-footer">
+              <Link href="/work" className="button-primary">
+                Explore all projects <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
+          </section>
         </section>
-      </main>
+                <section className="home-how-we-work">
+            <div className="home-process-heading">
+              <p className="eyebrow">05 / HOW WE WORK</p>
+              <h2>A clear process. A considered solution.</h2>
+              <p>
+                We keep projects collaborative and focused, guiding you
+                from the first conversation through to launch and beyond.
+              </p>
+            </div>
+
+            <div className="home-process-grid">
+              <article className="home-process-step">
+                <span className="home-process-number">01</span>
+                <h3>Discover</h3>
+                <p>
+                  We learn about your organisation, goals, audience and
+                  the challenges your digital project needs to address.
+                </p>
+              </article>
+
+              <article className="home-process-step">
+                <span className="home-process-number">02</span>
+                <h3>Plan</h3>
+                <p>
+                  We define the project scope, structure, priorities and
+                  a practical direction for the solution.
+                </p>
+              </article>
+
+              <article className="home-process-step">
+                <span className="home-process-number">03</span>
+                <h3>Build</h3>
+                <p>
+                  We design, develop and refine the experience, keeping
+                  you involved as the work takes shape.
+                </p>
+              </article>
+
+              <article className="home-process-step">
+                <span className="home-process-number">04</span>
+                <h3>Launch &amp; Support</h3>
+                <p>
+                  We prepare your solution for launch and can continue
+                  supporting its maintenance and improvement.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <section className="home-final-cta">
+            <div className="home-final-cta-copy">
+              <p className="eyebrow">LET&apos;S BUILD SOMETHING MEANINGFUL</p>
+              <h2>Have a business challenge in mind?</h2>
+              <p>
+                Tell us what you want to achieve. Let&apos;s explore how the
+                right digital solution can help move your business forward.
+              </p>
+            </div>
+            <Link href="/contact" className="button-primary">
+              Discuss your project <span aria-hidden="true">↗</span>
+            </Link>
+          </section>
+</main>
 
 <div className="trafficpeak-promo">
         <div className="trafficpeak-promo-inner">

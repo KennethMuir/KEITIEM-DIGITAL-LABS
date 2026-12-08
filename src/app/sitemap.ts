@@ -30,7 +30,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
     {
+      path: "/real-estate",
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/hospitality-lifestyle",
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/retail-ecommerce",
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/professional-enterprise",
+      priority: 0.9,
+      changeFrequency: "monthly" as const,
+    },
+    {
       path: "/work",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
+      path: "/about",
       priority: 0.8,
       changeFrequency: "monthly" as const,
     },

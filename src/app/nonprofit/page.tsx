@@ -54,7 +54,7 @@ const externalCosts = [
 ];
 
 export const metadata: Metadata = {
-  title: "Christian Non-Profit Website Initiative",
+  title: "Christian Church & Non-Profit Website Initiative",
   description:
     "Discover KEITIEM DIGITAL LABS' special website design and development initiative for qualifying Christian churches, ministries and non-profit organisations in Kenya and worldwide.",
   alternates: {
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Christian Non-Profit Website Initiative",
+    title: "Christian Church & Non-Profit Website Initiative",
     description:
       "Professional website design and development for qualifying Christian churches, ministries and non-profit organisations.",
     url: "https://keitiemdigitallabs.com/nonprofit",
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Christian Non-Profit Website Initiative",
+    title: "Christian Church & Non-Profit Website Initiative",
     description:
       "Professional website design and development for qualifying Christian non-profit organisations.",
   },
@@ -175,7 +175,7 @@ export default function NonprofitPage() {
                   to help your organisation plan its annual budget.
                 </p>
 
-<h4>Kenyan provider — Safaricom</h4>
+                <h4>Kenyan provider — Safaricom</h4>
                 <ul>
                   <li>
                     <strong>.co.ke domain:</strong> approximately $8.92/year

@@ -1,7 +1,36 @@
 import InnerPage from "@/components/inner-page";
 import ContactForm from "./contact-form";
 import { Suspense } from "react";
+import type { Metadata } from "next";
 
+
+export const metadata: Metadata = {
+  title: "Contact Us – Discuss Your Digital Project",
+  description:
+    "Have a website, SaaS, e-commerce or custom software project in mind? Contact KEITIEM DIGITAL LABS to discuss your goals and digital solutions.",
+  alternates: {
+    canonical: "/contact",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: "Contact Us – Discuss Your Digital Project",
+    description:
+      "Tell us what you want to make possible. Discuss your website, software or digital business project with our team.",
+    url: "https://keitiemdigitallabs.com/contact",
+    siteName: "KEITIEM DIGITAL LABS",
+    type: "website",
+    locale: "en_KE",
+  },
+  twitter: {
+    card: "summary",
+    title: "Contact Us – Discuss Your Digital Project",
+    description:
+      "Get in touch to discuss your next digital project.",
+  },
+};
 export default function ContactPage() {
   return (
     <InnerPage

@@ -18,7 +18,7 @@ import InnerPage from "@/components/inner-page";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Custom SaaS and E-Commerce Development",
+  title: "Custom SaaS & E-Commerce Development",
   description:
     "KEITIEM DIGITAL LABS builds custom SaaS platforms, e-commerce solutions, business applications and connected workflows for growing organisations.",
   alternates: {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Custom SaaS and E-Commerce Development",
+    title: "Custom SaaS & E-Commerce Development",
     description:
       "Discover custom web applications, online commerce, business systems and automation solutions from KEITIEM DIGITAL LABS.",
     url: "https://keitiemdigitallabs.com/saas-ecommerce",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Custom SaaS and E-Commerce Development",
+    title: "Custom SaaS & E-Commerce Development",
     description:
       "Purpose-built software, e-commerce and business systems by KEITIEM DIGITAL LABS.",
   },

@@ -1,11 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Monitor, ShoppingBag, Workflow } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import InnerPage from "@/components/inner-page";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Web Design and Software Portfolio",
+  title: "Website Design & Software Development Portfolio",
   description:
     "Explore KEITIEM DIGITAL LABS projects across business websites, e-commerce experiences, corporate platforms and digital solutions.",
   alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Web Design and Software Portfolio",
+    title: "Website Design & Software Development Portfolio",
     description:
       "View selected website, e-commerce and digital platform projects by KEITIEM DIGITAL LABS.",
     url: "https://keitiemdigitallabs.com/work",
@@ -26,19 +26,21 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Web Design and Software Portfolio",
+    title: "Website Design & Software Development Portfolio",
     description:
       "Selected business website, e-commerce and digital platform projects by KEITIEM DIGITAL LABS.",
   },
 };
 
-const projectTypes = [
-  { icon: Monitor, number: "01", title: "Business websites", text: "Brand-led websites, service pages and conversion-focused digital experiences.", tag: "WEB DESIGN" },
-  { icon: ShoppingBag, number: "02", title: "E-commerce experiences", text: "Online storefronts and customer journeys designed around products and people.", tag: "E-COMMERCE" },
-  { icon: Workflow, number: "03", title: "Business applications", text: "Custom platforms, management tools and connected workflows.", tag: "SAAS & SYSTEMS" },
-];
-
 const portfolioProjects = [
+  {
+    number: "01",
+    title: "Beauty in the Jungle",
+    text: "A beauty and lifestyle website presenting its services, brand experience and customer enquiries.",
+    tag: "BEAUTY & LIFESTYLE",
+    image: "/images/beauty-in-the-jungle-portfolio-preview.png",
+    href: "https://www.beautyinthejungle.com/",
+  },
   {
     number: "02",
     title: "Nexus Documentation",
@@ -74,7 +76,7 @@ const portfolioProjects = [
   {
     number: "06",
     title: "Velloria Westland Spa",
-    text: "A featured website project for a spa and hospitality brand.",
+    text: "A website project for a spa and hospitality brand.",
     tag: "SPA & HOSPITALITY",
     image: "/images/velloria-westland-spa-preview.webp",
     href: "https://velloriawestlandspa.com/",
@@ -84,88 +86,78 @@ const portfolioProjects = [
 export default function WorkPage() {
   return (
     <InnerPage
-      eyebrow="SELECTED WORK & CAPABILITIES"
-      title={<>Good work starts with <span className="gradient-text">the right questions.</span></>}
-      description="We bring design and technology together to solve practical business challenges. Explore a featured project and the kinds of solutions we create."
+      eyebrow="SELECTED WORK"
+      title={<>Digital work. <span className="gradient-text">Real businesses.</span></>}
+      description="Explore a selection of live websites designed and developed by KEITIEM DIGITAL LABS across beauty, retail, hospitality and professional services."
     >
-      <section className="inner-section section-shell">
-        <div className="featured-project">
-          <div className="featured-project-visual">
-            <Image
-              src="/images/clicknshop-portfolio-preview.png"
-              alt="ClickNShop e-commerce project preview"
-              fill
-              priority
-              sizes="(max-width: 700px) 100vw, 50vw"
-              style={{ objectFit: "cover", objectPosition: "top" }}
-            />
-          </div>
-
-          <div className="featured-project-content">
-            <span className="eyebrow">E-COMMERCE</span>
-            <h2>ClickNShop</h2>
-            <p>
-              A featured e-commerce project showcased through its storefront
-              design and shopping experience.
-            </p>
-          </div>
+      <section className="inner-section section-shell work-page">
+        <div className="work-page-heading">
+          <span className="eyebrow">THE PORTFOLIO</span>
+          <h2>A closer look at our work.</h2>
+          <p>
+            Every project has its own audience, purpose and business goals.
+            Explore the live websites to see each experience for yourself.
+          </p>
         </div>
 
-        <div className="eyebrow">MORE SELECTED PROJECTS</div>
-        <div className="work-grid portfolio-project-grid">
-          {portfolioProjects.map(({ number, title, text, tag, image, href }) => (
-            <article className="work-card" key={number}>
-              <div className="work-visual portfolio-project-visual">
-                <Image
-                  src={image}
-                  alt={`${title} website preview`}
-                  fill
-                  sizes="(max-width: 700px) 100vw, 33vw"
-                  style={{ objectFit: "cover", objectPosition: "top" }}
-                />
-                <span>{number}</span>
-              </div>
-              <div className="work-meta">{tag}</div>
-              <h2>{title}</h2>
-              <p>{text}</p>
-              {href && (
+        <div className="work-project-grid">
+          {portfolioProjects.map(
+            ({ number, title, text, tag, image, href }) => (
+              <article className="work-project-card" key={number}>
                 <a
                   href={href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-link"
-                  style={{ margin: "8px 23px 0" }}
+                  className="work-project-image"
+                  aria-label={`Visit the ${title} website`}
                 >
-                  Visit Live Website <ArrowUpRight size={17} />
+                  <Image
+                    src={image}
+                    alt={`${title} website preview`}
+                    fill
+                    priority={number === "01"}
+                    sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 50vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                  <span className="work-project-number">{number}</span>
                 </a>
-              )}
-            </article>
-          ))}
+
+                <div className="work-project-content">
+                  <div className="work-project-meta">{tag}</div>
+                  <h2>{title}</h2>
+                  <p>{text}</p>
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="work-project-link"
+                  >
+                    Visit Live Website <ArrowUpRight size={17} />
+                  </a>
+                </div>
+              </article>
+            ),
+          )}
         </div>
-        <div className="work-grid">
-          {projectTypes.map(({ icon: Icon, number, title, text, tag }) => (
-            <article className="work-card" key={number}>
-              <div className="work-visual"><Icon size={54} strokeWidth={1.1} /><span>{number}</span></div>
-              <div className="work-meta">{tag}</div>
-              <h2>{title}</h2>
-              <p>{text}</p>
-            </article>
-          ))}
-        </div>
+
         <div className="portfolio-note">
-          <span className="eyebrow">EXPLORE WHAT WE DO</span>
-          <h2>Different business needs. Thoughtful digital solutions.</h2>
+          <span className="eyebrow">HAVE A PROJECT IN MIND?</span>
+          <h2>Let’s create something that moves your business forward.</h2>
           <p>
-            Our work spans business websites, online shopping experiences
-            and digital platforms. The right approach depends on the goals,
-            audience and practical needs of each project.
+            Whether you need a business website, an e-commerce experience or a
+            custom digital platform, we can help you shape the right solution.
           </p>
-          <p>
-            <Link href="/web-design" className="text-link">Explore web design <ArrowUpRight size={17} /></Link>
-            {" · "}
-            <Link href="/saas-ecommerce" className="text-link">Explore SaaS and e-commerce <ArrowUpRight size={17} /></Link>
-          </p>
-          <Link href="/contact" className="text-link">Start a conversation <ArrowUpRight size={17} /></Link>
+          <div className="work-page-actions">
+            <Link href="/web-design" className="text-link">
+              Explore web design <ArrowUpRight size={17} />
+            </Link>
+            <Link href="/saas-ecommerce" className="text-link">
+              Explore SaaS and e-commerce <ArrowUpRight size={17} />
+            </Link>
+            <Link href="/contact" className="text-link">
+              Start a conversation <ArrowUpRight size={17} />
+            </Link>
+          </div>
         </div>
       </section>
     </InnerPage>
