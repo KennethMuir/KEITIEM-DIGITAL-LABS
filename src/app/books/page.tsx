@@ -8,7 +8,7 @@ const siteUrl = "https://keitiemdigitallabs.com";
 export const metadata: Metadata = {
   title: "Books by Kenneth Muiruri | KEITIEM DIGITAL LABS",
   description:
-    "Explore books by Kenneth Muiruri, including Being Black, a speculative coming-of-age story about identity, freedom and difference.",
+    "Explore books by Kenneth Muiruri, including Being Black, a speculative coming-of-age story, and Falling Up, an epic fantasy adventure in The Ultimate Series.",
   alternates: {
     canonical: `${siteUrl}/books`,
   },
@@ -39,6 +39,16 @@ const books = [
     cover: "/images/being-black-neon-futures.jpg",
     href: "/books/being-black",
     status: "Available now",
+  },
+  {
+    title: "Falling Up",
+    author: "Kenneth Muiruri",
+    category: "Epic fantasy · The Ultimate Series",
+    description:
+      "When Jonathan returns from the woods with a mysterious presence and extraordinary abilities, he discovers that an ancient darkness threatens the world — and that his own destiny is bound to the fight.",
+    cover: "/images/falling-up.avif",
+    href: "/books/falling-up",
+    status: "Kindle edition",
   },
 ];
 
