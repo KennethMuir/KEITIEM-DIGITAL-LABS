@@ -16,6 +16,7 @@ const companyLinks = [
   { label: "About KEITIEM", href: "/about" },
   { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
+  { label: "Pricing & Ownership Policy", href: "/pricing-policy" },
 ];
 
 export default function SiteFooter() {

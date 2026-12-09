@@ -1,0 +1,526 @@
+KEITIEM DIGITAL LABS
+CUSTOMER PRICING, SERVICES & WEBSITE OWNERSHIP POLICY
+Document type: Customer-Facing Pricing & Service Policy
+Business: KEITIEM DIGITAL LABS
+Market: Kenya and International
+Currency: Kenyan Shillings (KES), unless otherwise stated
+Effective date: 9 December 2026
+Version: 1.0 — Customer Edition
+Website: https://keitiemdigitallabs.com
+________________________________________
+IMPORTANT CUSTOMER INFORMATION — PRICING AND CONTRACTUAL CONDITIONS
+The prices in this document are indicative reference prices in Kenyan Shillings (KES), unless otherwise stated. They are intended to help customers understand the general cost of KEITIEM DIGITAL LABS services. They are not automatic fixed quotations, binding offers or guarantees that a project can be delivered at the stated price.
+The final price for any engagement will depend on the agreed scope, functionality, complexity, integrations, content requirements, delivery schedule, infrastructure and support requirements. A written quotation will identify the applicable price, deliverables, exclusions, payment milestones and quotation validity period.
+Unless a quotation expressly states otherwise, third-party subscriptions, domain and hosting renewals, paid software licences, advertising expenditure, transaction charges, infrastructure usage and other external costs are separate. Applicable taxes and statutory charges may also apply.
+Maintenance and support packages are limited to the services and quantities expressly included in the relevant service agreement. They do not provide unlimited content changes, development, support or emergency assistance. The agreement will specify applicable service limits, support hours, response targets, backup arrangements and exclusions.
+The applicable website ownership or licensing arrangement must be selected and recorded in the signed quotation or project agreement. Ownership transfers, licence rights, source-code access, third-party components, migration and termination are subject to that agreement and applicable third-party licence conditions.
+No project or recurring service is considered confirmed solely because a price appears in this document. Work begins after the relevant quotation or agreement has been accepted and the required initial payment and onboarding conditions have been met.
+This policy is general customer information. It does not replace the written quotation, development agreement, service agreement or licence agreement governing an individual engagement. Where there is a difference, the signed agreement for that engagement governs.
+________________________________________
+PART I — COMMERCIAL POSITIONING
+1. About KEITIEM DIGITAL LABS
+KEITIEM DIGITAL LABS provides digital solutions that help businesses establish their online presence, improve operations, connect with customers and grow.
+Our services cover:
+1.	Website Design & Development
+2.	SaaS Development
+3.	E-commerce Development
+4.	Website Care & Maintenance
+5.	Digital Marketing & Media Buying
+6.	CRM & Lead Management
+7.	Content & Brand Management
+8.	Business Automation & Integrations
+9.	Digital Strategy & Advisory
+We serve startups, entrepreneurs, SMEs, established organisations and institutions in Kenya and internationally.
+Our commercial approach combines project-based development with ongoing digital support and management services.
+2. Pricing principles
+•	All prices are indicative starting rates or estimated ranges, not automatic fixed quotations.
+•	Final pricing depends on project scope, complexity, integrations, content, timelines and support requirements.
+•	All quotations must specify deliverables, exclusions, payment milestones and ownership arrangements.
+•	Third-party subscriptions, advertising expenditure and infrastructure costs are excluded unless expressly included.
+•	Prices are subject to applicable taxes and statutory charges.
+•	International quotations may be issued in an agreed foreign currency.
+•	Custom enterprise projects require a discovery and scoping process.
+________________________________________
+PART II — INDICATIVE SERVICE RATE CARD
+3. Website Design & Development
+Service	Recommended price
+Landing page	KSh 25,000–40,000
+Starter business website	KSh 45,000–75,000
+Professional business website	KSh 80,000–150,000
+Corporate / enterprise website	KSh 150,000–300,000
+Advanced custom website	KSh 300,000–600,000+
+Standard deliverables may include
+•	Responsive website design.
+•	Mobile, tablet and desktop optimisation.
+•	Agreed website pages and sections.
+•	Contact and enquiry forms.
+•	WhatsApp integration where required.
+•	Basic technical SEO.
+•	Sitemap and search engine indexing configuration.
+•	Analytics integration where access is provided.
+•	Performance optimisation.
+•	Deployment and launch assistance.
+•	Agreed training and handover.
+Separately quoted work
+•	Extensive copywriting.
+•	Professional photography and videography.
+•	Advanced booking systems.
+•	Membership portals.
+•	Custom dashboards.
+•	Complex third-party integrations.
+•	Multilingual functionality.
+•	Large-scale content migration.
+•	Premium plugins and software licences.
+4. SaaS Development
+Service	Recommended price
+Discovery and requirements	KSh 15,000–50,000
+Prototype / clickable design	KSh 40,000–100,000
+Focused MVP	KSh 250,000–600,000
+Advanced SaaS platform	KSh 600,000–1,500,000
+Enterprise SaaS	KSh 1,500,000–5,000,000+
+Potential deliverables
+•	Product discovery and requirements.
+•	UI/UX design.
+•	Application architecture.
+•	User registration and authentication.
+•	User roles and permissions.
+•	Dashboards and reporting.
+•	Database design and implementation.
+•	Subscription and billing integrations.
+•	Administrative interfaces.
+•	API integrations.
+•	Testing and deployment.
+•	Technical documentation.
+The final price depends on the product's functionality, architecture, security requirements, user capacity, integrations and delivery milestones.
+5. E-commerce Development
+Service	Recommended price
+Starter online store	KSh 90,000–150,000
+Professional e-commerce store	KSh 150,000–300,000
+Advanced e-commerce platform	KSh 300,000–600,000
+Custom marketplace	KSh 600,000–1,500,000+
+Potential deliverables
+•	Product catalogue.
+•	Shopping cart.
+•	Checkout.
+•	Payment gateway integration.
+•	M-Pesa integration where supported.
+•	Customer accounts.
+•	Order management.
+•	Inventory functionality.
+•	Delivery configuration.
+•	Administrative dashboard.
+•	Sales reporting.
+•	Customer notifications.
+Payment gateway charges, transaction fees, SMS, email, hosting and external platform subscriptions are separate unless included in the quotation.
+6. Website Care & Maintenance
+Package	Price
+Essential Care	KSh 3,500/month
+Business Care	KSh 7,500/month
+Advanced Care	KSh 15,000/month
+Enterprise Support	KSh 25,000–50,000+/month
+Essential Care
+•	Routine website health checks.
+•	Basic technical troubleshooting.
+•	Agreed software and dependency updates.
+•	Basic security checks.
+•	Backup checks where supported.
+Business Care
+Includes Essential Care, plus:
+•	Routine backups.
+•	Uptime monitoring.
+•	Minor content updates.
+•	Basic performance monitoring.
+•	Monthly maintenance summary.
+Advanced Care
+Includes Business Care, plus:
+•	More frequent maintenance checks.
+•	Priority support.
+•	Performance reviews.
+•	Security monitoring.
+•	Agreed minor website improvements.
+Enterprise Support
+A tailored service arrangement with agreed response times, monitoring, support coverage, maintenance windows and escalation procedures.
+Exclusions: Major redesigns, new functionality, extensive content creation, third-party licence fees, emergency recovery outside the agreed scope and infrastructure charges are quoted separately.
+7. Digital Marketing & Media Buying
+Package	Price
+Starter	KSh 20,000–30,000/month
+Growth	KSh 35,000–60,000/month
+Performance	KSh 60,000–100,000/month
+Enterprise	KSh 100,000–250,000+/month
+Potential services
+•	Digital marketing strategy.
+•	Campaign planning.
+•	Social media marketing.
+•	Meta Ads management.
+•	Google Ads management.
+•	Audience targeting.
+•	Lead generation campaigns.
+•	Conversion tracking.
+•	Campaign optimisation.
+•	Performance reporting.
+Advertising spend is not included in management fees. Clients should fund their advertising accounts directly wherever possible.
+Campaign budgets, number of platforms, creative requirements and reporting frequency must be agreed before work begins.
+8. CRM & Lead Management
+Service	Price
+CRM setup	KSh 20,000–50,000
+Business CRM implementation	KSh 50,000–150,000
+Custom CRM development	KSh 150,000–500,000+
+CRM management and support	KSh 8,000–25,000/month
+Potential services
+•	CRM configuration.
+•	Lead capture forms.
+•	Customer database setup.
+•	Sales pipeline configuration.
+•	Lead assignment.
+•	Follow-up reminders.
+•	Email automation.
+•	Sales dashboards.
+•	Lead source tracking.
+•	Third-party CRM integrations.
+Third-party CRM subscriptions and messaging charges are separate.
+9. Content & Brand Management
+Service	Price
+Brand / content setup	KSh 15,000–40,000
+Starter management	KSh 20,000–35,000/month
+Growth management	KSh 35,000–60,000/month
+Full brand and content partnership	KSh 60,000–100,000+/month
+Potential services
+•	Content strategy.
+•	Content calendars.
+•	Social media graphics.
+•	Brand consistency management.
+•	Copywriting.
+•	Promotional campaign content.
+•	Company profile design.
+•	Brand templates.
+•	Content publishing coordination.
+Photography, videography, printing, influencer fees and paid media are separately quoted unless included.
+10. Business Automation & Integrations
+Service	Price
+Simple workflow automation	KSh 25,000–60,000
+Business process automation	KSh 60,000–150,000
+Multi-system integrations	KSh 150,000–350,000
+Advanced automation systems	KSh 350,000–800,000+
+Potential services
+•	Website-to-CRM automation.
+•	Lead follow-up workflows.
+•	Form-to-database automation.
+•	Automated email notifications.
+•	Payment notifications.
+•	Document generation.
+•	Internal approval workflows.
+•	API integrations.
+•	Automated reporting.
+•	Business process optimisation.
+Complexity, number of systems, API availability, security requirements and ongoing usage costs determine final pricing.
+11. Digital Strategy & Advisory
+Service	Price
+Initial digital assessment	KSh 10,000–20,000
+Digital strategy document	KSh 20,000–50,000
+Digital transformation roadmap	KSh 50,000–100,000
+Ongoing strategic advisory	KSh 15,000–40,000/month
+Enterprise consulting	KSh 100,000+
+Potential deliverables
+•	Digital business assessment.
+•	Technology recommendations.
+•	Competitor analysis.
+•	Website and platform strategy.
+•	Digital marketing strategy.
+•	Automation opportunities.
+•	Customer journey assessment.
+•	Digital transformation roadmap.
+•	Implementation planning.
+________________________________________
+PART III — COMBINED SERVICE PACKAGES
+12. Digital Launch Package
+Indicative price: KSh 45,000–85,000 one-off
+Designed for startups and small businesses establishing their digital presence.
+Potential inclusions:
+•	Business website.
+•	Agreed website pages.
+•	Contact and enquiry forms.
+•	WhatsApp integration.
+•	Basic technical SEO.
+•	Analytics configuration.
+•	Initial digital guidance.
+•	Website handover.
+Additional functionality and extensive content are quoted separately.
+13. Business Growth Package
+Indicative price: KSh 35,000–65,000/month
+Designed for businesses seeking ongoing digital management.
+Potential inclusions:
+•	Website care.
+•	Social media and content coordination.
+•	Digital marketing management.
+•	Lead management support.
+•	Performance reporting.
+Advertising expenditure and external subscriptions are excluded.
+14. Digital Operations Package
+Indicative price: KSh 75,000–150,000/month
+Designed for growing organisations.
+Potential inclusions:
+•	Website management.
+•	CRM and lead management.
+•	Business automation support.
+•	Digital marketing coordination.
+•	Reporting.
+•	Strategic advisory.
+Exact monthly deliverables and service limits must be documented in the service agreement.
+15. Custom Digital Platform Package
+Indicative project price: KSh 300,000–1,500,000+
+Designed for organisations requiring custom software or business platforms.
+Potential inclusions:
+•	Discovery and architecture.
+•	UI/UX design.
+•	Custom application development.
+•	Dashboards and user accounts.
+•	Database implementation.
+•	Integrations.
+•	Testing.
+•	Deployment.
+•	Documentation and handover.
+Enterprise platforms are individually scoped and quoted.
+________________________________________
+PART IV — DOMAIN, HOSTING AND RENEWALS
+16. Domain registration and renewal
+Domains should ordinarily be registered in the customer's legal name or nominated business entity, with the customer retaining registrar access.
+Indicative customer charges:
+Service	Recommended charge
+Domain renewal	Actual registrar cost
+Domain administration	Quoted separately where required
+Domain transfer assistance	KSh 2,000–5,000
+DNS configuration	KSh 2,000–5,000
+The domain's renewal price depends on its extension, registrar, taxes and current pricing.
+KEITIEM will communicate known renewal dates and applicable charges. The customer remains responsible for ensuring renewal funds and approvals are provided in time.
+17. Hosting and infrastructure
+Service	Recommended charge
+Standard managed hosting	Actual hosting cost
+Managed hosting and technical care	Actual hosting cost
+Premium / cloud infrastructure	Individually quoted
+SaaS infrastructure management	Individually quoted
+These are indicative service charges. They do not guarantee that every website can operate on the same hosting plan.
+Modern web applications may require separately billed:
+•	Cloud hosting.
+•	Databases.
+•	File storage.
+•	Email services.
+•	API usage.
+•	Transactional messaging.
+•	CDN and bandwidth.
+•	Monitoring services.
+•	Backup storage.
+Actual infrastructure charges may vary with usage.
+18. Renewal and billing rules
+•	Domain, hosting and software renewals must be disclosed separately.
+•	Renewal reminders should be issued before expiry where practicable.
+•	Third-party price increases may be passed on with notice.
+•	Services may be suspended for unpaid renewal charges after reasonable notice.
+•	KEITIEM is not responsible for domain expiry or third-party service interruption caused by failure to provide renewal funds on time.
+•	Customers should maintain access to their registrar and relevant service accounts.
+________________________________________
+PART V — WEBSITE OWNERSHIP AND LICENSING POLICY
+19. Purpose
+KEITIEM DIGITAL LABS recognises that website ownership is a material part of the customer's purchase decision.
+Every website development quotation must identify one of the following arrangements:
+1.	Full Website Ownership.
+2.	Managed Website Licence.
+3.	Rent-to-Own Website Arrangement.
+The selected arrangement must be stated in the signed quotation or project agreement.
+20. Option A — Full Website Ownership
+Typically recommended for customers purchasing a website through a one-off development engagement. The selected ownership arrangement must still be expressly recorded in the signed quotation or project agreement.
+Under this arrangement, the customer purchases the agreed website development work.
+After full payment and completion of the agreed handover obligations:
+•	The customer receives the agreed website source code and project files.
+•	The customer receives agreed administrative access.
+•	The customer receives the agreed database export or database access, where applicable.
+•	The customer receives relevant configuration and deployment documentation.
+•	The customer retains ownership of their domain.
+•	The customer owns their supplied business content, materials and customer data, subject to applicable third-party rights.
+•	Rights in specifically commissioned custom-developed deliverables transfer or are assigned as expressly stated in the project agreement.
+•	The customer may arrange hosting or further development with another provider, subject to third-party licences and technical dependencies.
+Important limitations
+Full ownership does not automatically transfer:
+•	Third-party software.
+•	Open-source software beyond the rights granted by its licence.
+•	Commercial fonts, stock images or licensed media.
+•	Paid plugins or subscription-based tools.
+•	Proprietary libraries and frameworks.
+•	KEITIEM's pre-existing tools, reusable components, templates, methods and development systems.
+These remain subject to their original ownership and licence conditions.
+Any exception or separately licensed component must be disclosed in the project agreement.
+21. Option B — Managed Website Licence
+Designed for customers who prefer a lower initial payment and ongoing managed service.
+Under this arrangement:
+•	KEITIEM retains ownership of its proprietary website source code, reusable components and licensed systems.
+•	The customer receives a non-exclusive right to use the agreed website while the licence remains active and payments are current.
+•	The customer retains ownership of their domain, supplied content, business information and customer data.
+•	KEITIEM may manage hosting, deployment, maintenance, security and technical updates as specified in the agreement.
+•	The customer cannot resell, sublicense, copy or redistribute KEITIEM's proprietary software unless expressly authorised.
+•	The customer may request a separate source-code buyout or migration quotation.
+Licence termination
+When the licence expires or is terminated:
+•	The customer's right to use KEITIEM's licensed proprietary software ends, subject to any agreed transition period.
+•	The customer retains their domain and original business content.
+•	The customer may request an export of their customer data in a reasonably available format.
+•	Migration assistance, alternative hosting and source-code acquisition are subject to separate agreement and pricing.
+•	Any outstanding fees remain payable.
+KEITIEM must not retain or use customer data for unrelated purposes after termination, except where lawful retention is required.
+22. Option C — Rent-to-Own Website
+Designed for customers who prefer staged payments rather than a large upfront development cost.
+Recommended arrangements:
+Arrangement	Contract period
+Short-term	12 months
+Extended	24 months
+The monthly payment will be calculated according to the agreed development cost, contract duration, hosting, maintenance and any other included services. The quotation must disclose the total contract price, monthly payment amount, payment schedule and all included and excluded services before the customer accepts the arrangement. No standard monthly rent-to-own price is implied by this policy.
+Conditions
+•	The customer receives access to the agreed website functionality.
+•	The domain is registered in the customer's name wherever practicable.
+•	The agreement identifies the total contract price and payment schedule.
+•	The agreement identifies the exact website and deliverables that will transfer.
+•	The customer must complete all required payments before ownership transfer.
+•	Upon completion of the contractual payments and settlement of outstanding amounts, the agreed custom website deliverables transfer to the customer under the ownership terms in the agreement.
+•	Third-party software and licensed components remain subject to their licences.
+Early termination
+The agreement must specify:
+•	Whether early termination is permitted.
+•	Any outstanding balance or early termination charge.
+•	Whether payments already made are refundable.
+•	Whether the customer can purchase the remaining balance and complete the transfer early.
+•	What happens to hosting, maintenance and the website after termination.
+No early termination penalty should be imposed unless it has been clearly disclosed and agreed in the signed contract.
+23. Ownership comparison
+Feature	Full ownership	Managed licence	Rent-to-own
+Domain owned by customer	Yes	Yes	Yes
+Source code transferred	Yes, after payment, for agreed deliverables	No, unless bought out	After full contractual payment
+Customer content owned by customer	Yes	Yes	Yes
+Customer data accessible	Yes	Yes, subject to agreement	Yes
+Hosting included	Optional	As agreed	As agreed
+Maintenance included	Optional	As agreed	As agreed
+Monthly payment	Not required for ownership	Usually required	Required during term
+Migration to another provider	Permitted, subject to licences	Subject to licence and migration terms	After transfer
+KEITIEM proprietary tools transferred	No, unless expressly agreed	No	No, unless expressly agreed
+________________________________________
+PART VI — SUPPORT, MAINTENANCE AND SERVICE TERMS
+24. Maintenance scope
+Maintenance services are limited to the package and deliverables purchased.
+A monthly maintenance agreement must specify:
+•	Supported website or application.
+•	Included maintenance tasks.
+•	Number or limits of minor content changes.
+•	Backup frequency.
+•	Monitoring arrangements.
+•	Support channels.
+•	Response targets.
+•	Emergency support arrangements.
+•	Excluded services.
+•	Monthly fee and billing date.
+New pages, redesigns, new integrations and significant functionality changes are not automatically included in ordinary maintenance.
+25. Indicative support targets
+The following are proposed service targets, not guaranteed resolution times.
+Support level	Initial response target
+Essential Care Within 2 business days
+Business Care Within 1 business day
+Advanced Care Within 8 business hours
+Enterprise Support As agreed in the service-level agreement
+Response time means acknowledgement and initial assessment, not guaranteed resolution.
+Business hours, public holidays, emergency coverage and maintenance windows should be defined in the relevant service agreement.
+26. Warranty and defect correction
+For fixed-scope development projects:
+•	KEITIEM will correct reproducible defects that cause agreed deliverables to materially fail their documented specifications.
+•	Unless the signed project agreement specifies otherwise, the defect-correction period is 30 calendar days from formal project acceptance. The agreement should identify the acceptance date and the procedure for reporting reproducible defects.
+•	The warranty does not cover new features, customer changes, third-party outages, unsupported modifications, misuse or problems outside KEITIEM's control.
+•	Additional work outside the warranty is quoted separately.
+The warranty does not replace ongoing maintenance.
+27. Change requests
+Requests outside the signed project scope are treated as change requests.
+KEITIEM will:
+1.	Review the requested change.
+2.	Assess technical and commercial implications.
+3.	Provide an additional quotation or revised milestone.
+4.	Obtain written approval.
+5.	Schedule the work.
+No additional chargeable work should commence without approval.
+________________________________________
+PART VII — PAYMENT AND COMMERCIAL TERMS
+28. Project payment structure
+For standard fixed-price projects:
+•	50% deposit before commencement.
+•	50% before final handover or production transfer.
+For larger projects:
+•	Payments may be divided into discovery, design, development, testing and deployment milestones.
+•	Each milestone must have a defined deliverable and payment amount.
+•	Work may be paused if an agreed milestone payment is overdue.
+29. Monthly service billing
+•	Monthly retainers are payable in advance.
+•	Services commence after payment and agreed onboarding.
+•	Additional work outside the retainer is quoted separately.
+•	Advertising budgets and third-party subscription charges are not included unless expressly stated.
+•	Cancellation notice periods must be specified in the signed service agreement.
+30. Quotations
+Every quotation should state:
+•	Client's legal or business name.
+•	Project name.
+•	Scope of work.
+•	Deliverables.
+•	Exclusions.
+•	Total fee.
+•	Payment schedule.
+•	Delivery timeline.
+•	Ownership or licence model.
+•	Hosting and renewal obligations.
+•	Support and warranty terms.
+•	Quotation validity period.
+Recommended quotation validity: 14 calendar days unless otherwise stated.
+31. Late payments and suspension
+If a customer fails to pay an agreed amount:
+•	KEITIEM may issue a written payment reminder.
+•	Work may be suspended after reasonable notice.
+•	Hosting or managed services may be suspended in accordance with the relevant contract and applicable law.
+•	Unpaid invoices remain payable.
+•	Reinstatement may require settlement of outstanding charges.
+Customer data and access must be handled in accordance with the agreement and applicable law.
+________________________________________
+PART VIII — CUSTOMER DATA, SECURITY AND CONFIDENTIALITY
+32. Customer data
+Customers retain rights in their business and customer data, subject to applicable law.
+KEITIEM will:
+•	Use customer data only for agreed service delivery and other lawful purposes.
+•	Restrict access to authorised personnel and service providers.
+•	Apply reasonable security measures.
+•	Avoid disclosing confidential customer information without authorisation, except where legally required.
+•	Provide agreed data exports and handover assistance.
+•	Handle personal data in accordance with applicable data protection requirements.
+Where KEITIEM processes personal data on behalf of a customer, the parties will document their respective data-processing responsibilities and applicable safeguards in the relevant agreement or data-processing addendum, as required by applicable law.
+33. Customer responsibilities
+Customers must:
+•	Provide accurate business information and authorised content.
+•	Ensure they have rights to supplied images, logos, documents and other materials.
+•	Provide timely feedback and approvals.
+•	Maintain their own registrar and business account access.
+•	Pay applicable third-party subscription and renewal charges.
+•	Avoid unlawful, infringing or harmful website content.
+•	Keep their account credentials secure.
+34. Confidentiality
+Both parties should protect confidential business, technical, financial and operational information received during the engagement.
+The parties must protect confidential information in accordance with the applicable agreement. Confidentiality obligations will continue after termination for the period specified in that agreement or for any longer period required by applicable law.
+________________________________________
+PART IX — ACCEPTANCE AND CONTRACTUAL DOCUMENTATION
+35. Project acceptance
+The project agreement must establish how deliverables are reviewed and accepted.
+The customer should have an agreed review period to identify defects or omissions against the approved scope.
+Requests for additional features or design changes outside the approved scope are handled through the change-request process.
+36. Governing terms
+This document provides customers with general information about KEITIEM DIGITAL LABS' services, indicative prices and commercial arrangements.
+It does not replace the written quotation or signed agreement applicable to an individual project or service.
+Each engagement will be governed by its accepted quotation and, where applicable, a service agreement, licence agreement or development contract identifying the agreed scope, pricing, rights, responsibilities and termination provisions.
+For engagements in Kenya, the parties' rights and obligations are subject to applicable Kenyan law, including relevant data protection, intellectual property, consumer protection and tax requirements.
+For international engagements, the applicable jurisdiction and contractual terms will be identified in the relevant agreement.
+________________________________________
+
+CLIENT ACKNOWLEDGEMENT
+The customer should review the applicable quotation and agreement to confirm the selected services, deliverables, final price, payment schedule, ownership or licensing arrangement, hosting responsibilities, renewals and ongoing support before accepting the engagement.
+
+KEITIEM DIGITAL LABS
+Digital experiences. Smarter business.
+https://keitiemdigitallabs.com
+END OF DOCUMENT

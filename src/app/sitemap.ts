@@ -64,6 +64,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
       changeFrequency: "yearly" as const,
     },
+    {
+      path: "/pricing-policy",
+      priority: 0.6,
+      changeFrequency: "yearly" as const,
+    },
   ];
 
   return publicPages.map((page) => ({
