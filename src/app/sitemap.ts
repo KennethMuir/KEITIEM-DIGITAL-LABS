@@ -70,6 +70,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
     },
     {
+      path: "/books",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
+    {
       path: "/books/being-black",
       priority: 0.8,
       changeFrequency: "monthly" as const,

@@ -89,6 +89,7 @@ export default function SiteFooter() {
           <div className="footer-navigation-column">
             <h2>Connect</h2>
             <nav aria-label="Connect with KEITIEM">
+              <Link href="/books">Books</Link>
               <a
                 href="https://www.linkedin.com/company/keitiem-digital-labs/posts/?viewAsMember=true"
                 target="_blank"
