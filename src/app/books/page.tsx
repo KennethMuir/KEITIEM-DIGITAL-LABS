@@ -60,6 +60,16 @@ const books = [
     href: "/books/abominable",
     status: "Complete five-book series",
   },
+  {
+    title: "STRINGED DRUMS",
+    author: "Kenneth Muiruri",
+    category: "Poetry · Illustrated collection",
+    description:
+      "An illustrated collection of brave, relatable poetry exploring love, survival, difficult decisions, confusion and the experiences that shape our lives.",
+    cover: "/images/stringed-drums.avif",
+    href: "/books/stringed-drums",
+    status: "Kindle edition",
+  },
 ];
 
 export default function BooksPage() {

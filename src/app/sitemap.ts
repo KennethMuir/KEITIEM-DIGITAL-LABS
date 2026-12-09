@@ -89,6 +89,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
       changeFrequency: "monthly" as const,
     },
+    {
+      path: "/books/stringed-drums",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
   ];
 
   return publicPages.map((page) => ({
