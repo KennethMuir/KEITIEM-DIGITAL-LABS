@@ -50,6 +50,16 @@ const books = [
     href: "/books/falling-up",
     status: "Kindle edition",
   },
+  {
+    title: "ABOMINABLE",
+    author: "Kenneth Muiruri",
+    category: "Christian-inspired adventure · Five-book series",
+    description:
+      "Follow Kira through a world of spiritual conflict, courage, faith and restoration in this five-book journey from darkness towards light.",
+    cover: "/images/abominable-book-1.png",
+    href: "/books/abominable",
+    status: "Complete five-book series",
+  },
 ];
 
 export default function BooksPage() {
