@@ -77,7 +77,7 @@ export default function BooksPage() {
     <main className={styles.page}>
       <header className={styles.topbar}>
         <Link href="/" className={styles.wordmark}>
-          KEITIEM<span>.</span>
+          KENNETH MUIRURI
         </Link>
         <Link href="/" className={styles.backLink}>
           KEITIEM DIGITAL LABS ↗
