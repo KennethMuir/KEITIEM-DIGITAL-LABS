@@ -69,6 +69,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       changeFrequency: "yearly" as const,
     },
+    {
+      path: "/books/being-black",
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    },
   ];
 
   return publicPages.map((page) => ({
