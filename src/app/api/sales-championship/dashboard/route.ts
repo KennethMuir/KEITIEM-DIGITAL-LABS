@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { unstable_rethrow } from "next/navigation";
 import { getSalesDatabase } from "@/lib/sales-championship/db";
 import { getCurrentSalesUser } from "@/lib/sales-championship/current-user";
 
@@ -233,11 +234,17 @@ export async function GET() {
       },
     });
   } catch (error) {
-    const safeError = error as { name?: string; code?: string };
+    unstable_rethrow(error);
+    const safeError = error as {
+      name?: string;
+      code?: string;
+      message?: string;
+    };
 
     console.error("Sales dashboard data request failed:", {
-      name: safeError?.name,
-      code: safeError?.code,
+      name: safeError?.name ?? "UnknownError",
+      code: safeError?.code ?? null,
+      message: safeError?.message ?? "No error message available.",
     });
 
     return errorResponse(

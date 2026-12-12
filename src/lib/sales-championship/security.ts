@@ -1,6 +1,7 @@
 import "server-only";
 
 const PRODUCTION_ORIGIN = "https://keitiemdigitallabs.com";
+const WWW_PRODUCTION_ORIGIN = "https://www.keitiemdigitallabs.com";
 
 const DEVELOPMENT_ORIGINS = new Set([
   "http://localhost:3000",
@@ -24,11 +25,15 @@ export function isAllowedSalesOrigin(request: Request): boolean {
     }
 
     if (process.env.NODE_ENV === "production") {
-      return parsedOrigin.origin === PRODUCTION_ORIGIN;
+      return (
+        parsedOrigin.origin === PRODUCTION_ORIGIN ||
+        parsedOrigin.origin === WWW_PRODUCTION_ORIGIN
+      );
     }
 
     return (
       parsedOrigin.origin === PRODUCTION_ORIGIN ||
+      parsedOrigin.origin === WWW_PRODUCTION_ORIGIN ||
       DEVELOPMENT_ORIGINS.has(parsedOrigin.origin)
     );
   } catch {
