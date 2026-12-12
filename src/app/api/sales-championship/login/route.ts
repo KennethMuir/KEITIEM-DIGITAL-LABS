@@ -32,6 +32,8 @@ function rateLimitResponse(retryAfterSeconds: number) {
 }
 
 export async function POST(request: NextRequest) {
+  let stage = "origin_validation";
+
   try {
     if (!isAllowedSalesOrigin(request)) {
       return NextResponse.json(
@@ -40,6 +42,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    stage = "ip_rate_limit";
     const ip = getSalesClientIp(request);
     const ipLimit = await checkSalesRateLimit(
       "login-ip",
@@ -52,6 +55,7 @@ export async function POST(request: NextRequest) {
       return rateLimitResponse(ipLimit.retryAfterSeconds);
     }
 
+    stage = "request_body";
     let body: unknown;
 
     try {
@@ -99,6 +103,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    stage = "email_rate_limit";
     const emailLimit = await checkSalesRateLimit(
       "login-email",
       email,
@@ -110,6 +115,7 @@ export async function POST(request: NextRequest) {
       return rateLimitResponse(emailLimit.retryAfterSeconds);
     }
 
+    stage = "user_lookup";
     const sql = getSalesDatabase();
 
     const result = await sql`
@@ -140,6 +146,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    stage = "password_verification";
     const passwordMatches = await bcrypt.compare(
       password,
       user.password_hash
@@ -197,6 +204,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    stage = "last_login_update";
     const updated = await sql`
       UPDATE sales_championship_users AS users
       SET last_login_at = NOW(),
@@ -236,6 +244,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
+    stage = "session_creation";
     await createSalesSession({
       userId: user.id,
       email: user.email,
@@ -250,7 +259,9 @@ export async function POST(request: NextRequest) {
     });
   } catch (error) {
     console.error("Sales Championship login failed:", {
+      stage,
       name: error instanceof Error ? error.name : "UnknownError",
+      message: error instanceof Error ? error.message.slice(0, 400) : "Unknown failure",
       code:
         typeof error === "object" &&
         error !== null &&
