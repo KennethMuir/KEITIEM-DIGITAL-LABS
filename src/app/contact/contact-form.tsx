@@ -1,10 +1,11 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 const availableServices = [
+  "Advertise",
   "Web Design",
   "SaaS / E-Commerce",
   "SaaS Development",
@@ -27,6 +28,11 @@ export default function ContactForm() {
   const [feedback, setFeedback] = useState("");
   const [service, setService] = useState(availableServices.includes(requestedService) ? requestedService : "");
   const [message, setMessage] = useState(requestedMessage.slice(0, 5000));
+  const formStartedAt = useRef<number | null>(null);
+
+  useEffect(() => {
+    formStartedAt.current = Date.now();
+  }, []);
 
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -37,6 +43,7 @@ export default function ContactForm() {
     const form = event.currentTarget;
     const formData = new FormData(form);
     const payload = Object.fromEntries(formData.entries());
+    payload.formStartedAt = String(formStartedAt.current ?? Date.now());
 
     try {
       const response = await fetch("/api/contact", {
@@ -54,6 +61,7 @@ export default function ContactForm() {
       setStatus("success");
       setFeedback("Thank you. Your enquiry has been received.");
       form.reset();
+      formStartedAt.current = Date.now();
       setService("");
       setMessage("");
     } catch (error) {
@@ -67,7 +75,18 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="contact-form" onSubmit={handleSubmit}>
+    <form id="contact-quote" className="contact-form" onSubmit={handleSubmit}>
+      <div className="contact-honeypot" aria-hidden="true">
+        <label>
+          Leave this field empty
+          <input
+            type="text"
+            name="website"
+            tabIndex={-1}
+            autoComplete="off"
+          />
+        </label>
+      </div>
       <div className="form-row">
         <label>
           Your name
@@ -133,8 +152,8 @@ export default function ContactForm() {
       </label>
 
       <p className="contact-message-disclaimer">
-        This is a suggested message to help you get started. Feel free to edit
-        it, remove anything that does not apply, and tell us exactly what you need.
+        Share your goals, requirements and expected timeline. If you arrived
+        with a suggested message, feel free to edit it before sending.
       </p>
 
       <button

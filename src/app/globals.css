@@ -6272,6 +6272,41 @@ body:has(main > .hero) .cta-panel {
   color: #ffffff;
 }
 
+.footer-navigation-column nav .footer-employee-signup {
+  margin-top: 8px;
+  padding: 10px 13px;
+  border: 1px solid rgba(36, 91, 219, 0.55);
+  border-radius: 7px;
+  background: linear-gradient(
+    110deg,
+    rgba(36, 91, 219, 0.2),
+    rgba(128, 103, 245, 0.16)
+  );
+  color: #f6f8fc;
+  font-size: 11px;
+  font-weight: 700;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.footer-navigation-column nav .footer-employee-signup:hover {
+  border-color: #8067f5;
+  background: linear-gradient(
+    110deg,
+    rgba(36, 91, 219, 0.35),
+    rgba(128, 103, 245, 0.3)
+  );
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.footer-navigation-column nav .footer-employee-signup:focus-visible {
+  outline: 2px solid #19c6a0;
+  outline-offset: 3px;
+}
+
 .footer-initiative-note {
   max-width: 190px;
   margin: 17px 0 0;
@@ -8645,4 +8680,210 @@ body:has(main > .hero) .cta-panel {
   .policy-table tbody td {
     padding: 12px 13px;
   }
+}
+/* KEITIEM CONTACT ENQUIRY EXPERIENCE V2 */
+.contact-primary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.contact-primary-actions .button-primary,
+.contact-call-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 21px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.contact-primary-actions .button-primary:hover,
+.contact-call-button:hover {
+  transform: translateY(-2px);
+}
+
+.contact-call-button {
+  border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.035);
+  color: #F6F8FC;
+}
+
+.contact-call-button:hover {
+  border-color: #8067F5;
+  background: rgba(128,103,245,.12);
+}
+
+.contact-assurances {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 22px;
+  color: #AEB8C8;
+  font-size: 11px;
+}
+
+.contact-assurances span::before {
+  content: "✓";
+  margin-right: 7px;
+  color: #19C6A0;
+  font-weight: 800;
+}
+
+#contact-quote {
+  scroll-margin-top: 110px;
+}
+
+.contact-next-steps,
+.contact-capabilities,
+.contact-faq {
+  margin-top: 65px;
+}
+
+.contact-next-steps h2,
+.contact-capabilities h2,
+.contact-faq h2 {
+  max-width: 650px;
+  margin: 13px 0 25px;
+  color: #F6F8FC;
+  font-size: clamp(25px, 3.5vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.contact-process-grid,
+.contact-capability-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.contact-process-grid article,
+.contact-capability-grid article {
+  padding: 23px 20px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 10px;
+  background: rgba(255,255,255,.025);
+}
+
+.contact-step-number {
+  color: #19C6A0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.contact-process-grid h3,
+.contact-capability-grid h3 {
+  margin: 13px 0 9px;
+  color: #F6F8FC;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.contact-process-grid p,
+.contact-capability-grid p {
+  margin: 0;
+  color: #AEB8C8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.contact-faq details {
+  padding: 18px 2px;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.contact-faq summary {
+  color: #F6F8FC;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.contact-faq details p {
+  max-width: 720px;
+  margin: 12px 0 0;
+  color: #AEB8C8;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+@media (max-width: 760px) {
+  .contact-primary-actions {
+    align-items: stretch;
+  }
+
+  .contact-primary-actions .button-primary,
+  .contact-call-button {
+    flex: 1 1 180px;
+  }
+
+  .contact-assurances {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .contact-next-steps,
+  .contact-capabilities,
+  .contact-faq {
+    margin-top: 45px;
+  }
+
+  .contact-process-grid,
+  .contact-capability-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* KEITIEM CONTACT BOOKING PLACEHOLDER V1 */
+.contact-call-button:disabled {
+  cursor: not-allowed;
+  opacity: .78;
+  transform: none;
+}
+
+.contact-call-button:disabled:hover {
+  transform: none;
+  border-color: rgba(255,255,255,.2);
+  background: rgba(255,255,255,.035);
+}
+
+.contact-booking-coming-soon {
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: rgba(128,103,245,.16);
+  color: #C7BCFF;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  text-transform: uppercase;
+}
+
+.contact-booking-note {
+  flex-basis: 100%;
+  margin: 0;
+  color: #AEB8C8;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* KEITIEM CONTACT HONEYPOT V1 */
+.contact-honeypot {
+  position: absolute !important;
+  left: -10000px !important;
+  top: auto !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
 }
