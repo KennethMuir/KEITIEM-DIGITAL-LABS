@@ -118,6 +118,12 @@ export default function SiteFooter() {
               >
                 Boost Your Website Traffic with TrafficPeak <ArrowUpRight size={13} />
               </a>
+              <Link
+                href="/sales-championship/login"
+                className="footer-employee-signup"
+              >
+                Sign In <ArrowUpRight size={14} />
+              </Link>
             </nav>
           </div>
         </div>
