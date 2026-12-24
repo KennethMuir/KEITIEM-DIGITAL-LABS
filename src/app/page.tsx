@@ -341,6 +341,71 @@ export default function HomePage() {
                   </a>
                 </div>
               </article>
+              <article className="home-selected-card">
+                <a
+                  href="https://gold-wood.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="home-selected-visual"
+                >
+                  <Image
+                    src="/images/gold-wood-portfolio-preview.png"
+                    alt="Gold Wood furniture and interiors website preview"
+                    fill
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                </a>
+                <div className="home-selected-content">
+                  <span className="home-selected-category">FURNITURE &amp; INTERIORS</span>
+                  <h3>Gold Wood</h3>
+                  <p>
+                    A refined digital experience showcasing furniture
+                    collections and bespoke furniture solutions.
+                  </p>
+                  <a
+                    href="https://gold-wood.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="home-selected-link"
+                  >
+                    Visit website <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+
+              <article className="home-selected-card">
+                <a
+                  href="https://davimo-gold.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="home-selected-visual"
+                >
+                  <Image
+                    src="/images/davimo-gold-portfolio-preview.png"
+                    alt="Davimo Gold cakes and bakery website preview"
+                    fill
+                    sizes="(max-width: 700px) 100vw, 33vw"
+                    style={{ objectFit: "cover", objectPosition: "top" }}
+                  />
+                </a>
+                <div className="home-selected-content">
+                  <span className="home-selected-category">CAKES &amp; CONFECTIONS</span>
+                  <h3>Davimo Gold</h3>
+                  <p>
+                    An elegant bakery experience presenting cake collections
+                    and personalised cake enquiries.
+                  </p>
+                  <a
+                    href="https://davimo-gold.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="home-selected-link"
+                  >
+                    Visit website <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
             </div>
 
             <div className="home-selected-footer">

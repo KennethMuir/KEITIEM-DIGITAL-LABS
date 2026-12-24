@@ -81,14 +81,30 @@ const portfolioProjects = [
     image: "/images/velloria-westland-spa-preview.webp",
     href: "https://velloriawestlandspa.com/",
   },
-];
+
+    {
+      number: "07",
+      title: "Gold Wood",
+      text: "A refined digital experience showcasing furniture collections and bespoke furniture solutions.",
+      tag: "FURNITURE & INTERIORS",
+      image: "/images/gold-wood-portfolio-preview.png",
+      href: "https://gold-wood.vercel.app/",
+    },
+    {
+      number: "08",
+      title: "Davimo Gold",
+      text: "An elegant bakery experience presenting cake collections and personalised cake enquiries.",
+      tag: "CAKES & CONFECTIONS",
+      image: "/images/davimo-gold-portfolio-preview.png",
+      href: "https://davimo-gold.vercel.app/",
+    },  ];
 
 export default function WorkPage() {
   return (
     <InnerPage
       eyebrow="SELECTED WORK"
       title={<>Digital work. <span className="gradient-text">Real businesses.</span></>}
-      description="Explore a selection of live websites designed and developed by KEITIEM DIGITAL LABS across beauty, retail, hospitality and professional services."
+      description="Explore a selection of live websites designed and developed by KEITIEM DIGITAL LABS across beauty, retail, furniture, bakery, hospitality and professional services."
     >
       <section className="inner-section section-shell work-page">
         <div className="work-page-heading">
